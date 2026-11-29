@@ -4,7 +4,7 @@
 const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..");
-const { T, S, M } = require("./data.js");
+const { T, S, M, R } = require("./data.js");
 const template = fs.readFileSync(path.join(__dirname, "template.html"), "utf8").replace(/\r\n/g, "\n");
 const dictPath = path.join(__dirname, "en.json");
 const dict = fs.existsSync(dictPath) ? JSON.parse(fs.readFileSync(dictPath, "utf8")) : {};
@@ -72,6 +72,18 @@ ${pad}</details></li>`).join("\n");
 
 const missing = Object.keys(TSRC).filter((k) => !T.some((t) => t.en === k)).concat(Object.keys(SSRC).filter((k) => !S.some((s) => s.en === k)));
 if (missing.length) console.warn("Eşleşmeyen kaynak anahtarı:", missing);
+
+// Ruh sağlığı kartları
+const ruh = R.map((r, i) => `${pad}<li id="ruh-k${i + 1}"><details class="acc">
+${pad}  <summary><span>${names(r)}</span></summary>
+${pad}  <div class="acc__body">
+${pad}    <p><span class="k">${t_("Nedir?")}</span>${esc(t_(r.d))}</p>
+${pad}    <p><span class="k">${t_("Belirtiler")}</span>${esc(t_(r.s))}</p>
+${pad}    <p class="q"><span class="k">${t_("Yaşayan biri anlatıyor")}</span>${esc(t_(r.q))}</p>
+${pad}    <p><span class="k">${t_("Tedavi")}</span>${esc(t_(r.t))}</p>
+${pad}    <p class="src">${t_("Kaynak:")} ${r.src.map(([h, x]) => `<a href="${h}">${t_(x)}</a>`).join(" · ")}</p>
+${pad}  </div>
+${pad}</details></li>`).join("\n");
 
 // Madde kartları: sıra, "en hafif" sanılandan en ağırına
 const madde = M.map((m, i) => `${pad}<li id="madde-k${i + 1}"><details class="acc">
@@ -196,7 +208,7 @@ const html = chapters(tpl)
   .replaceAll("{{URL}}", SITE + (en ? "en/" : ""))
   .replace("{{EN_NOTE}}", en ? `  <p>This is a translation; the Turkish page is the original. The laws, services and phone numbers are those of Türkiye. Some helplines may answer only in Turkish, so ask whether someone speaks your language.</p>\n` : "")
   .replace("{{HERO}}", hero)
-  .replace("{{TERMS}}", terms).replace("{{STIS}}", stis)
+  .replace("{{RUH}}", ruh).replace("{{R_COUNT}}", R.length).replace("{{TERMS}}", terms).replace("{{STIS}}", stis)
   .replace("{{MADDE}}", madde).replaceAll("{{T_COUNT}}", T.length).replace("{{S_COUNT}}", S.length);
 // iki ve daha çok kaynağı olan satırlar katlanır; tek kaynak açık kalır
 const folded = html.replace(/<p class="src">([\s\S]*?)<\/p>/g, (m, x) => {

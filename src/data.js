@@ -7,7 +7,7 @@ const T=[
     {f:"ic",tr:"Psikolojik şiddet",en:"Emotional abuse",d:"Aşağılama, tehdit, bağırma, korkutma ve sürekli eleştiriyle birini kontrol etmek. Vücutta iz bırakmaz ama 6284 sayılı Kanun'a göre şiddettir.",q:"Her akşam eve gelmeden önce “bugün neye kızacak” diye midenin kasılması.",x:"Bu bir tartışma değil, şiddettir. ALO 183'ü ara. Koruyucu tedbir kararı için delil ya da belge aranmaz."},
     {f:"ic",tr:"Zorlayıcı kontrol",en:"Coercive control",d:"Paranın, telefonunun, kıyafetinin, kiminle görüştüğünün ve nereye gittiğinin adım adım kontrol edilmesi. Tek tek küçük görünen kurallar, birleşince bir kafese dönüşür.",q:"“Seni korumak için” konum paylaşımı, şifrelerin istenmesi, maaşının onun hesabına yatması.",x:"Ekonomik bağımsızlığını korumaya çalış, kendi adına bir hesabın olsun. ALO 183 ve ŞÖNİM bu konuda da danışmanlık verir."},
     {f:"ic",tr:"Sessiz ceza / Taş duvar",en:"Silent treatment / Stonewalling",d:"Bir tartışmadan sonra günlerce konuşmamak, seni yok saymak, soruları cevapsız bırakmak. Psikolog John Gottman, taş duvar davranışını ilişkileri en çok yıpratan dört davranıştan biri olarak sayar.",q:"Kızdığında üç gün tek kelime etmiyor. Sen ne yaptığını bilmeden özür diliyorsun.",x:"Sakinleşmek için ara vermek normaldir, cezalandırmak için susmak değil. “Ne zaman konuşabiliriz?” diye sor. Hep tekrarlanıyorsa bu bir örüntüdür."},
-    {f:"ic",tr:"Duygusal şantaj",en:"Emotional blackmail",d:"Korku, yükümlülük ve suçluluk duygularını kullanarak istediğini yaptırmak.",q:"“Beni gerçekten sevsen gitmezdin.” ya da “Ayrılırsan kendime bir şey yaparım.”",x:"Başkasının hayatının sorumlusu sen değilsin. Ciddi bir tehlike görüyorsan 112'yi ara ama kararını değiştirmek zorunda değilsin."},
+    {f:"ic",id:"terim-duygusal-santaj",tr:"Duygusal şantaj",en:"Emotional blackmail",d:"Korku, yükümlülük ve suçluluk duygularını kullanarak istediğini yaptırmak.",q:"“Beni gerçekten sevsen gitmezdin.” ya da “Ayrılırsan kendime bir şey yaparım.”",x:"Başkasının hayatının sorumlusu sen değilsin. Ciddi bir tehlike görüyorsan 112'yi ara ama kararını değiştirmek zorunda değilsin."},
     {f:"ic",tr:"Üçgenleme",en:"Triangulation",d:"Seni kıskandırmak ya da güvensiz hissettirmek için araya üçüncü bir kişiyi sokmak. Bu bir eski sevgili, bir arkadaş ya da aile üyesi olabilir.",q:"“Eski sevgilim bu konuda hiç böyle yapmazdı.” ya da “Herkes senin yanlış olduğunu düşünüyor.”",x:"Kıyaslamaya girme. “Konu biziz, başkası değil” diyerek konuyu geri getir."},
     {f:"ic",tr:"İnkâr et, saldır, rolleri değiştir",en:"DARVO",d:"İngilizce “Deny, Attack, Reverse Victim and Offender” ifadesinin kısaltması. Yanlış yapan kişi önce inkâr eder, sonra sana saldırır ve sonunda kendini mağdur, seni suçlu gibi gösterir.",q:"“Bana bağırdın” dediğinde: “Ben mi? Asıl sen beni bu hale getiriyorsun, sen toksiksin.”",x:"Konuşmayı başa döndür: “Şu an senin bağırmanı konuşuyoruz.” Döngü değişmiyorsa sorun anlatma şeklinde değil, karşındakindedir."},
     {f:"ic",tr:"Travma bağı",en:"Trauma bonding",d:"İyi ve kötü günlerin sırayla geldiği bir döngüde, sana zarar veren kişiye güçlü bir bağlılık hissetmek. “Neden ayrılamıyorum?” sorusunun cevabı çoğu zaman budur. Kökü çocukluktaki bakım verenlerle kurulan bağda olabilir.",q:"Kavga, ardından özür ve çok güzel bir hafta, sonra yine kavga. Her “iyi gün” seni biraz daha bağlıyor.",x:"Bu bir zayıflık değil, beynin ödül ve ceza döngüsüne verdiği tepkidir. Teması kes, notlarını oku ve bir terapistten destek al."},
@@ -70,3 +70,126 @@ const M = [
     src: [["https://www.who.int/news-room/fact-sheets/detail/opioid-overdose", "DSÖ, Opioid aşırı dozu"], ["https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/uyusturucumucadele2026.pdf", "Hacettepe Halk Sağlığı, UNODC 2025 özeti"]] },
 ];
 module.exports.M = M;
+
+// Ruh sağlığı kartları: yaygın sorunlar. Her satır DSÖ ya da NHS kaynağına dayanır; alıntılar gerçek kişilere ait değildir.
+const R = [
+ {
+  "tr": "Kaygı bozuklukları",
+  "en": "Anxiety disorders",
+  "d": "Herkes zaman zaman kaygılanır. Kaygı bozukluğunda korku ve endişe çok yoğundur, kontrol edilemez, aylarca sürer ve günlük hayatı engeller. Yaygın kaygı, panik bozukluk, sosyal kaygı ve fobiler bu gruptadır. Dünyada en sık görülen ruhsal sorundur ve çoğu zaman çocukluk ya da ergenlikte başlar.",
+  "s": "Odaklanamamak, karar verememek, gerginlik, huzursuzluk, sinirlilik, bulantı, çarpıntı, terleme, titreme, uykusuzluk, kötü bir şey olacakmış hissi ve kaygı veren durumlardan kaçmak.",
+  "q": "“Sınav, sağlık, ailem… Bir endişe bitince diğeri başlıyor. Kafamın içini susturamıyorum.”",
+  "t": "Psikolojik tedavi çok etkilidir; yaşa ve şiddete göre ilaç da düşünülebilir. Buna rağmen dünyada kaygı bozukluğu olan her 4 kişiden yalnızca 1'i tedavi alıyor.",
+  "src": [
+   [
+    "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders",
+    "DSÖ, Kaygı bozuklukları"
+   ]
+  ]
+ },
+ {
+  "tr": "Depresyon",
+  "en": "Depression",
+  "d": "Sıradan bir üzüntü değildir. En az iki haftadır, neredeyse her gün ve günün çoğunda süren çökkünlük, boşluk ya da sinirlilik ya da hiçbir şeyden keyif alamamaktır.",
+  "s": "Dikkat dağınıklığı, aşırı suçluluk ve değersizlik, gelecekten umutsuzluk, ölüm ya da hayatına son verme düşünceleri, uyku ve iştah değişiklikleri, sürekli yorgunluk.",
+  "q": "“Yataktan kalkmak bile dağa tırmanmak gibi. Aslında üzgün de değilim; hiçbir şey hissetmiyorum.”",
+  "t": "Psikolojik tedavi etkilidir; yaşa ve şiddete göre ilaç da düşünülebilir. Hayatına son vermeyi düşünüyorsan bu bölümün ilk başlığına bak.",
+  "src": [
+   [
+    "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
+    "DSÖ, Ruhsal bozukluklar"
+   ],
+   [
+    "https://www.who.int/news-room/fact-sheets/detail/depression",
+    "DSÖ, Depresyon"
+   ]
+  ]
+ },
+ {
+  "tr": "Bipolar bozukluk",
+  "en": "Bipolar disorder",
+  "d": "Depresyon dönemleriyle aşırı yükselmiş ruh hâli (mani) dönemleri arasında gidip gelmektir. Bu dönemler genellikle günler ya da haftalar sürer; arada belirtisiz dönemler olabilir. Gün içinde modunun değişmesi bipolar bozukluk demek değildir.",
+  "s": "Yükselme döneminde: aşırı mutluluk ya da öfke, çok fazla enerji, uykuya ihtiyaç duymamak, hızlı konuşmak, düşüncelerin yarışması, aşırı özgüven, düşünmeden para harcamak ya da riskli davranmak. Çöküş döneminde: depresyon belirtileri.",
+  "q": "“Üç gün neredeyse hiç uyumadım ama kendimi dünyanın en güçlü insanı gibi hissettim. Sonra haftalarca yataktan çıkamadım.”",
+  "t": "İlaç, hastalığı tanımaya yönelik eğitim ve sosyal destekle kontrol altına alınır. Tedaviye düzenli devam etmek önemlidir.",
+  "src": [
+   [
+    "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
+    "DSÖ, Ruhsal bozukluklar"
+   ],
+   [
+    "https://www.nhs.uk/mental-health/conditions/bipolar-disorder/overview/",
+    "NHS, Bipolar bozukluk"
+   ]
+  ]
+ },
+ {
+  "tr": "Obsesif kompulsif bozukluk (OKB)",
+  "en": "Obsessive compulsive disorder (OCD)",
+  "d": "İstemediği hâlde tekrar tekrar gelen rahatsız edici düşünceler (obsesyon) ve bu sıkıntıyı kısa süre hafifletmek için yapılan tekrarlayan davranışlardır (kompulsiyon). Düzenli ya da titiz olmak OKB değildir. Çoğu zaman ergenlikte ya da genç yetişkinlikte başlar.",
+  "s": "Kapıyı ya da ocağı defalarca kontrol etmek, durmadan el yıkamak, saymak, belli bir sırayla yapmadan rahat edememek; bunların saatler alması ve sıkıntı vermesi.",
+  "q": "“Ocağı kapattığımı biliyorum ama emin olmadan çıkamıyorum. Beşinci kez kontrol ediyorum, içim yine rahat etmiyor.”",
+  "t": "Konuşma terapisi ve gerekirse ilaçla kontrol altına alınır; tedavisiz genellikle düzelmez. OKB'nin olması “deli” olduğun anlamına gelmez ve senin suçun değildir.",
+  "src": [
+   [
+    "https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/overview/",
+    "NHS, OKB"
+   ]
+  ]
+ },
+ {
+  "tr": "Dikkat eksikliği ve hiperaktivite bozukluğu (DEHB)",
+  "en": "ADHD",
+  "d": "Dikkatsizlik ve/veya aşırı hareketlilik ile dürtüselliktir. Belirtiler genellikle 12 yaşından önce başlar ve okulu, işi ya da ilişkileri belirgin şekilde etkiler. Kızlarda dikkatsizlik ön planda olduğu için daha geç fark edilebilir.",
+  "s": "Kolay dağılmak, söyleneni dinleyememek, gündelik işleri unutmak; kıpır kıpır olmak, yerinde duramamak, sırasını bekleyememek, sözü kesmek. Yorgunluk, kaygı ve stres de benzer belirtiler verebilir.",
+  "q": "“Ders çalışmaya oturuyorum, yirmi dakika sonra kendimi başka üç işe başlamış buluyorum. Tembel değilim ama kimse buna inanmıyor.”",
+  "t": "Tanı için uzman değerlendirmesi gerekir. Destek ve davranışsal yöntemler, bazı durumlarda ilaç kullanılır.",
+  "src": [
+   [
+    "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/symptoms/",
+    "NHS, DEHB"
+   ],
+   [
+    "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
+    "DSÖ, Ruhsal bozukluklar"
+   ]
+  ]
+ },
+ {
+  "tr": "Travma sonrası stres bozukluğu (TSSB)",
+  "en": "PTSD",
+  "d": "Çok korkutucu ya da sarsıcı bir olaydan sonra gelişebilir: saldırı, şiddet, kaza, deprem gibi. Belirtiler hemen ya da aylar, hatta yıllar sonra başlayabilir.",
+  "s": "Olayı yeniden yaşıyor gibi olmak (canlanan anılar, kâbuslar), olayı hatırlatan yer ve kişilerden kaçmak, sürekli tehlike beklemek, irkilmek, uykusuzluk, sinirlilik, fiziksel nedeni bulunmayan ağrılar.",
+  "q": "“Bir kapı çarptığında bir anda o geceye dönüyorum. Herkes çoktan unuttuğumu sanıyor.”",
+  "t": "Etkili psikolojik tedavisi var; gerekirse ilaç da kullanılır.",
+  "src": [
+   [
+    "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
+    "DSÖ, Ruhsal bozukluklar"
+   ],
+   [
+    "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/overview/",
+    "NHS, TSSB"
+   ]
+  ]
+ },
+ {
+  "tr": "Şizofreni ve psikoz",
+  "en": "Schizophrenia and psychosis",
+  "d": "Gerçekliği algılamayı ve davranışları etkiler. Bölünmüş kişilik değildir ve genellikle kişiyi şiddete yatkın yapmaz. Dünyada yaklaşık her 300 kişiden birinde görülür.",
+  "s": "Başkalarının duymadığı sesleri duymak ya da olmayan şeyleri görmek, kanıt olsa da değişmeyen inançlar, düşüncelerin ve konuşmanın karışması, içe kapanma, duyguların azalması.",
+  "q": "“Herkesin beni izlediğinden ve düşüncelerimi duyduğundan emindim. Sonradan bunun hastalığın bir parçası olduğunu anladım.”",
+  "t": "İlaç, hastalık eğitimi, aile desteği ve rehabilitasyonla tedavi edilir. Hastaların en az üçte biri tamamen iyileşir; erken tedavi önemlidir.",
+  "src": [
+   [
+    "https://www.who.int/news-room/fact-sheets/detail/schizophrenia",
+    "DSÖ, Şizofreni"
+   ],
+   [
+    "https://www.nhs.uk/mental-health/conditions/schizophrenia/overview/",
+    "NHS, Şizofreni"
+   ]
+  ]
+ }
+];
+module.exports.R = R;
