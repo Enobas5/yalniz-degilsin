@@ -145,8 +145,11 @@ ul.d + ol.n { margin-top: 1.4em; }
 .lang { flex: none; display: inline-flex; align-items: center; min-height: 44px; font-size: 0.9375rem; white-space: nowrap; color: var(--text-2); text-decoration: none; }
 .lang:hover { color: var(--text); text-decoration: underline; }
 .exit { flex: none; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: 0.9375rem; white-space: nowrap; text-decoration-thickness: 2px; text-decoration-color: var(--accent); }
-.intro__exit { font-size: 0.9375rem; margin-top: 12px; }
-.intro__urgent.intro__exit a { color: inherit; font-size: inherit; font-weight: 450; text-decoration: underline; }
+.intro__safe { grid-column: 3 / span 3; margin-top: 18px; max-width: 40em; font-size: 0.875rem; line-height: 1.5; color: var(--muted); }
+.intro__safe b { color: var(--text-2); font-weight: 600; }
+.intro__safe ul { list-style: none; padding: 0; margin-top: 6px; display: grid; gap: 4px; }
+.intro__safe li { position: relative; padding-left: 14px; }
+.intro__safe li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
 .progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; }
 .progress i { display: block; height: 100%; width: 100%; background: var(--c); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); transition: background-color 300ms ease; }
 
@@ -476,7 +479,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   :root { --margin: 32px; --section: 96px; --label: 56px; }
   .intro__text { grid-column: 1 / -1; }
   .now .label, .now ul { grid-column: 1 / -1; }
-  .intro__lead, .intro__urgent { grid-column: 2 / -1; }
+  .intro__lead, .intro__urgent, .intro__safe { grid-column: 2 / -1; }
   .chapter__head, .blocks, .help, .privacy h2, .privacy ul, .privacy .src { grid-column: 1 / -1; }
   .help { position: static; }
   .index .label { grid-column: 1 / -1; margin-bottom: 14px; }
@@ -554,7 +557,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   body { font-size: 1.0625rem; }
   .wordmark { font-size: 1.375rem; }
   .intro { padding-top: 56px; }
-  .intro__lead, .intro__urgent { grid-column: 1 / -1; }
+  .intro__lead, .intro__urgent, .intro__safe { grid-column: 1 / -1; }
   .intro__lead { margin-top: 28px; font-size: 1.1875rem; }
   .hero { margin-top: 48px; }
   .dots--lg { display: none; } .dots--sm { display: block; }
@@ -639,7 +642,15 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
     </div>
     <p class="intro__lead fade-up">If you can't talk to your family, have no one at home to ask, or feel too embarrassed to open up to anyone, this page is for you. Each topic explains what it is, gives a real example, shows step by step what you can do, and tells you who to contact.</p>
     <p class="intro__urgent fade-up">If a life is in danger or you are thinking of harming yourself, call now: <a href="tel:112">112</a></p>
-    <p class="intro__urgent intro__exit fade-up">If someone comes near, tap <b>Quick exit</b>, or on a computer press the <b>Delete</b> (Del) key once; a weather page opens. <a href="#gizlilik">Staying private</a></p>
+    <div class="intro__safe fade-up">
+      <p><b>If it would be a problem for someone to know you visited this page:</b></p>
+      <ul>
+        <li>If someone comes near, tap <b>Quick exit</b>, or on a computer press <b>Delete</b>; a weather page opens.</li>
+        <li>Open the page in a <b>private tab</b>; it isn't saved in history. Chrome: ⋮ menu → New Incognito tab. Samsung Internet: Tabs → Turn on Secret mode. Safari on iPhone: Tabs → Private.</li>
+        <li>Delete the search you used to find this page from Google's <b>My Activity</b> page (myactivity.google.com).</li>
+        <li>If you think your phone is being monitored, use another device.</li>
+      </ul>
+    </div>
   </section>
 
   <nav class="now grid fade-up" aria-labelledby="now-baslik">
