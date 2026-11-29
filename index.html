@@ -145,11 +145,18 @@ ul.d + ol.n { margin-top: 1.4em; }
 .lang { flex: none; display: inline-flex; align-items: center; min-height: 44px; font-size: 0.9375rem; white-space: nowrap; color: var(--text-2); text-decoration: none; }
 .lang:hover { color: var(--text); text-decoration: underline; }
 .exit { flex: none; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: 0.9375rem; white-space: nowrap; text-decoration-thickness: 2px; text-decoration-color: var(--accent); }
-.intro__safe { grid-column: 3 / span 3; margin-top: 18px; max-width: 40em; font-size: 0.875rem; line-height: 1.5; color: var(--muted); }
+.intro__safe { grid-column: 3 / -1; margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--rule); font-size: 0.9375rem; line-height: 1.5; color: var(--muted); }
+.intro__safe-t { font-weight: 600; color: var(--text-2); }
 .intro__safe b { color: var(--text-2); font-weight: 600; }
-.intro__safe ul { list-style: none; padding: 0; margin-top: 6px; display: grid; gap: 4px; }
-.intro__safe li { position: relative; padding-left: 14px; }
-.intro__safe li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+.intro__safe ul { list-style: none; padding: 0; margin-top: 12px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 40px; }
+.intro__safe li { position: relative; padding-left: 16px; }
+.intro__safe li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+@media (max-width: 720px) {
+  .intro__safe { margin-top: 20px; padding-top: 0; border-top: 0; font-size: 0.875rem; }
+  .intro__safe ul { grid-template-columns: 1fr; gap: 6px; margin-top: 6px; }
+  .intro__safe li { padding-left: 14px; }
+  .intro__safe li::before { width: 5px; height: 5px; top: 0.6em; }
+}
 .progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; }
 .progress i { display: block; height: 100%; width: 100%; background: var(--c); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); transition: background-color 300ms ease; }
 
@@ -644,12 +651,12 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
     <p class="intro__lead fade-up">Ailenle konuşamıyorsan, evde soracak kimse yoksa ya da utandığın için kimseye açılamıyorsan bu sayfa senin için. Her konuda ne olduğu, gerçek bir örnek, adım adım ne yapabileceğin ve kime başvurabileceğin var.</p>
     <p class="intro__urgent fade-up">Hayati tehlike varsa ya da kendine zarar vermeyi düşünüyorsan hemen ara: <a href="tel:112">112</a></p>
     <div class="intro__safe fade-up">
-      <p><b>Bu sayfaya girdiğinin bilinmesi sorun olacaksa:</b></p>
+      <p class="intro__safe-t">Bu sayfaya girdiğinin bilinmesi sorun olacaksa</p>
       <ul>
-        <li>Yanına biri gelirse <b>Hızlı çık</b>'a dokun, bilgisayardaysan <b>Delete</b> tuşuna bas; hava durumu açılır.</li>
-        <li>Sayfayı <b>gizli sekmede</b> aç, geçmişe yazılmaz. Chrome'da: ⋮ menüsü → Yeni gizli sekme. Samsung İnternet'te: Sekmeler → Gizli modu aç. iPhone'da Safari: Sekmeler → Özel.</li>
-        <li>Bu sayfayı bulmak için yaptığın aramayı Google'da <b>Etkinliğim</b> sayfasından (myactivity.google.com) sil.</li>
-        <li>Telefonunun izlendiğini düşünüyorsan başka bir cihaz kullan.</li>
+        <li><b>Hızlı çık:</b> Yanına biri gelirse yukarıdaki düğmeye dokun, bilgisayardaysan Delete tuşuna bas; hava durumu açılır.</li>
+        <li><b>Gizli sekme:</b> Gizli sekmede açtığın sayfa geçmişe yazılmaz. Chrome: ⋮ menüsü → Yeni gizli sekme. Samsung İnternet: Sekmeler → Gizli modu aç. iPhone'da Safari: Sekmeler → Özel.</li>
+        <li><b>Arama geçmişi:</b> Bu sayfayı bulmak için yaptığın aramayı Google'da Etkinliğim sayfasından (myactivity.google.com) sil.</li>
+        <li><b>Başka cihaz:</b> Telefonunun izlendiğini düşünüyorsan başka bir cihaz kullan.</li>
       </ul>
     </div>
   </section>

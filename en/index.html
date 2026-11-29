@@ -145,11 +145,18 @@ ul.d + ol.n { margin-top: 1.4em; }
 .lang { flex: none; display: inline-flex; align-items: center; min-height: 44px; font-size: 0.9375rem; white-space: nowrap; color: var(--text-2); text-decoration: none; }
 .lang:hover { color: var(--text); text-decoration: underline; }
 .exit { flex: none; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: 0.9375rem; white-space: nowrap; text-decoration-thickness: 2px; text-decoration-color: var(--accent); }
-.intro__safe { grid-column: 3 / span 3; margin-top: 18px; max-width: 40em; font-size: 0.875rem; line-height: 1.5; color: var(--muted); }
+.intro__safe { grid-column: 3 / -1; margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--rule); font-size: 0.9375rem; line-height: 1.5; color: var(--muted); }
+.intro__safe-t { font-weight: 600; color: var(--text-2); }
 .intro__safe b { color: var(--text-2); font-weight: 600; }
-.intro__safe ul { list-style: none; padding: 0; margin-top: 6px; display: grid; gap: 4px; }
-.intro__safe li { position: relative; padding-left: 14px; }
-.intro__safe li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+.intro__safe ul { list-style: none; padding: 0; margin-top: 12px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 40px; }
+.intro__safe li { position: relative; padding-left: 16px; }
+.intro__safe li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+@media (max-width: 720px) {
+  .intro__safe { margin-top: 20px; padding-top: 0; border-top: 0; font-size: 0.875rem; }
+  .intro__safe ul { grid-template-columns: 1fr; gap: 6px; margin-top: 6px; }
+  .intro__safe li { padding-left: 14px; }
+  .intro__safe li::before { width: 5px; height: 5px; top: 0.6em; }
+}
 .progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; }
 .progress i { display: block; height: 100%; width: 100%; background: var(--c); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); transition: background-color 300ms ease; }
 
@@ -643,12 +650,12 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
     <p class="intro__lead fade-up">If you can't talk to your family, have no one at home to ask, or feel too embarrassed to open up to anyone, this page is for you. Each topic explains what it is, gives a real example, shows step by step what you can do, and tells you who to contact.</p>
     <p class="intro__urgent fade-up">If a life is in danger or you are thinking of harming yourself, call now: <a href="tel:112">112</a></p>
     <div class="intro__safe fade-up">
-      <p><b>If it would be a problem for someone to know you visited this page:</b></p>
+      <p class="intro__safe-t">If it would be a problem for someone to know you visited this page</p>
       <ul>
-        <li>If someone comes near, tap <b>Quick exit</b>, or on a computer press <b>Delete</b>; a weather page opens.</li>
-        <li>Open the page in a <b>private tab</b>; it isn't saved in history. Chrome: ⋮ menu → New Incognito tab. Samsung Internet: Tabs → Turn on Secret mode. Safari on iPhone: Tabs → Private.</li>
-        <li>Delete the search you used to find this page from Google's <b>My Activity</b> page (myactivity.google.com).</li>
-        <li>If you think your phone is being monitored, use another device.</li>
+        <li><b>Quick exit:</b> If someone comes near, tap the button at the top, or on a computer press Delete; a weather page opens.</li>
+        <li><b>Private tab:</b> A page opened in a private tab isn't saved in history. Chrome: ⋮ menu → New Incognito tab. Samsung Internet: Tabs → Turn on Secret mode. Safari on iPhone: Tabs → Private.</li>
+        <li><b>Search history:</b> Delete the search you used to find this page from Google's My Activity page (myactivity.google.com).</li>
+        <li><b>Another device:</b> If you think your phone is being monitored, use another device.</li>
       </ul>
     </div>
   </section>
