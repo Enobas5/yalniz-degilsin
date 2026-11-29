@@ -184,7 +184,7 @@ function translate(html) {
     .replace('<html lang="tr"', '<html lang="en"')
     .replace(/(["(])(fonts|img)\//g, "$1../$2/")
     // İngilizce menü daha uzun: sıkışık düzene daha erken geç
-    .replaceAll("max-width: 1190px", "max-width: 1295px").replaceAll("min-width: 1190.02px", "min-width: 1295.02px").replaceAll("max-width: 1345px", "max-width: 1485px").replaceAll("max-width: 1630px", "max-width: 1810px");
+    .replaceAll("max-width: 1190px", "max-width: 1295px").replaceAll("min-width: 1190.02px", "min-width: 1295.02px").replaceAll("max-width: 1345px", "max-width: 1510px").replaceAll("max-width: 1630px", "max-width: 1810px");
 }
 const JS = ["Koyu tema", "Açık tema", "Sonuç sayısı: ", "Sonuç yok", " · kart", " kavram gösteriliyor", " enfeksiyon gösteriliyor", "Hepsini kapat", "Hepsini aç", "Gizli kalmak", "Gizlilik", "Rehber"];
 

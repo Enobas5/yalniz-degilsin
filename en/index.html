@@ -117,13 +117,13 @@ ul.d + ol.n { margin-top: 1.4em; }
 
 /* ---------- üst çubuk ---------- */
 .bar {
-  position: sticky; top: 0; z-index: 30; height: var(--bar);
-  display: flex; align-items: center; gap: 28px; padding-inline: var(--margin);
+  position: sticky; top: 0; z-index: 30; min-height: var(--bar);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; padding-inline: var(--margin);
   background: var(--bg); border-bottom: 1px solid var(--rule);
 }
 .wordmark { font-family: var(--serif); font-size: 1.5rem; line-height: 1; text-decoration: none; white-space: nowrap; letter-spacing: -0.01em; }
 .menu { flex: 1; display: flex; justify-content: flex-end; }
-.menu ul { list-style: none; display: flex; gap: 24px; }
+.menu ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 24px; }
 .menu a {
   display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
   font-size: 0.9375rem; color: var(--muted); text-decoration: none; white-space: nowrap;
@@ -140,7 +140,6 @@ ul.d + ol.n { margin-top: 1.4em; }
 }
 .bar-btn:hover, .theme-toggle:hover { color: var(--text); }
 .bar-btn svg { width: 16px; height: 16px; }
-.bar-btn kbd { font: 500 0.75rem var(--font); padding: 1px 6px; border: 1px solid var(--rule-strong); border-radius: 4px; }
 .theme-toggle { padding-left: 24px; border-left: 1px solid var(--rule); }
 .lang { flex: none; display: inline-flex; align-items: center; min-height: 44px; font-size: 0.9375rem; white-space: nowrap; color: var(--text-2); text-decoration: none; }
 .lang:hover { color: var(--text); text-decoration: underline; }
@@ -501,10 +500,9 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   .menu a, .bar-btn, .bar .theme-toggle, .lang, .bar .exit { font-size: 0.875rem; }
   .menu a { gap: 5px; }
   .menu .ico { width: 16px; height: 16px; }
-  .bar-btn kbd { display: none; }
-  .bar .theme-toggle { padding-left: 14px; }
+    .bar .theme-toggle { padding-left: 14px; }
 }
-@media (min-width: 1295.02px) and (max-width: 1485px) {
+@media (min-width: 1295.02px) and (max-width: 1510px) {
   .bar { gap: 12px; padding-inline: 24px; }
   .menu ul { gap: 11px; }
   .menu a, .bar-btn, .bar .theme-toggle, .lang, .bar .exit { font-size: 0.8125rem; }
@@ -525,7 +523,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   html[lang="tr"] .menu ul { gap: 20px; }
   html[lang="tr"] .bar { gap: 20px; }
 }
-@media (min-width: 1275px) and (max-width: 1485px) {
+@media (min-width: 1275px) and (max-width: 1510px) {
   html[lang="tr"] .menu a, html[lang="tr"] .bar-btn, html[lang="tr"] .bar .theme-toggle, html[lang="tr"] .lang, html[lang="tr"] .bar .exit { font-size: 0.875rem; }
 }
 
@@ -546,7 +544,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   .dock button, .dock a {
     display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
     border: 0; background: none; color: var(--muted); text-decoration: none; cursor: pointer;
-    font: 500 0.6875rem var(--font); letter-spacing: 0.02em; position: relative;
+    font: 500 0.75rem var(--font); letter-spacing: 0.01em; position: relative;
   }
   .dock svg { width: 22px; height: 22px; }
   .dock [aria-expanded="true"], .dock button:active { color: var(--text); }
@@ -635,7 +633,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
       <li data-c="rehber"><a href="#rehber"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9 10.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg>Directory</a></li>
     </ul>
   </nav>
-  <button class="bar-btn" type="button" data-open="search-dlg" aria-haspopup="dialog"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+  <button class="bar-btn" type="button" data-open="search-dlg" aria-haspopup="dialog"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5" stroke-linecap="round"/></svg><span>Search</span></button>
   <button class="theme-toggle" type="button" id="theme">Light theme</button>
   <a class="lang" id="lang" data-lang href="../" hreflang="tr" lang="tr">Türkçe</a> <a class="exit" id="quick-exit" data-exit href="https://www.google.com/search?q=hava+durumu" rel="noreferrer">Quick exit</a>
   <div class="progress" aria-hidden="true"><i></i></div>
@@ -823,7 +821,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
             <li><strong>Sexual abuse:</strong> At Child Monitoring Centres (ÇİM) in hospitals, the statement, examination and other steps are done in one place with specialists. This way you don't have to tell what happened over and over.</li>
             <li><strong>Life in danger:</strong> <a href="tel:112">112</a>.</li>
           </ul>
-          <p><strong>If you are over 18</strong>, the rights under Law No. 6284 in the <a href="#iliski-hukuk">Harassment and violence section</a> apply to you too. This law protects both children and adult family members against domestic violence. ŞÖNİM and ALO 183 help with this as well.</p>
+          <p><strong>If you are over 18</strong>, the rights under Law No. 6284 under <a href="#iliski-hukuk">"Know your legal rights"</a> apply to you too. This law protects both children and adult family members against domestic violence. ŞÖNİM and ALO 183 help with this as well.</p>
           <details class="srcs"><summary>Sources (2)</summary><p class="src"><a href="https://hsgm.saglik.gov.tr/depo/Mevzuat/Kanunlar/Cocuk_Koruma_Kanunu_5395.pdf">Child Protection Law No. 5395 (Turkish)</a> · <a href="https://aile.gov.tr/sss/cocuk-hizmetleri-genel-mudurlugu/koruyucu-ve-onleyici-hizmetler/">Ministry, Child Monitoring Centres (Turkish)</a></p></details>
         </div>
       </div>
@@ -932,7 +930,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
             <li><strong>Take short, regular breaks.</strong> Studying for hours without a break ruins your focus and raises your anxiety.</li>
             <li><strong>Sleep.</strong> Most teenagers need 8–10 hours of sleep a night.</li>
             <li><strong>Ask what you don't understand.</strong> Instead of memorising, ask your teacher or a friend for help.</li>
-            <li><strong>Talk.</strong> If there is pressure at home or you can't cope, tell your school counsellor. If hopelessness takes over, see <a href="#ruh-kriz">this topic</a>.</li>
+            <li><strong>Talk.</strong> If there is pressure at home or you can't cope, tell your school counsellor. If hopelessness takes over, see <a href="#ruh-kriz">the topic on self-harm</a>.</li>
           </ul>
           <details class="srcs"><summary>Sources (2)</summary><p class="src"><a href="https://www.nhs.uk/mental-health/children-and-young-adults/help-for-teenagers-young-adults-and-students/tips-on-preparing-for-exams/">NHS, Preparing for exams</a> · <a href="https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/help-your-child-beat-exam-stress/">NHS, Exam stress</a></p></details>
         </div>
@@ -975,7 +973,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
             <li><strong>Talk.</strong> You can talk about them with a friend, a relative or a teacher.</li>
             <li><strong>Set small goals.</strong> Don't try to do everything at once. Food, sleep and a little movement are enough.</li>
             <li><strong>Don't numb the pain with alcohol, cigarettes, drugs or gambling.</strong> They make mental health worse.</li>
-            <li><strong>Get help.</strong> If you can't carry on with daily life, contact your family doctor, ALO 182 or your school counsellor. If you feel you don't want to live, <a href="#ruh-kriz">look here right away</a>.</li>
+            <li><strong>Get help.</strong> If you can't carry on with daily life, contact your family doctor, ALO 182 or your school counsellor. If you feel you don't want to live, see <a href="#ruh-kriz">the topic on self-harm</a> right away.</li>
           </ul>
           <p class="src">Source: <a href="https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/">NHS, Grief and loss</a></p>
         </div>
@@ -1464,8 +1462,8 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
             <li><strong>It can be withdrawn.</strong> Even if you said yes at first, you can change your mind at any moment.</li>
             <li><strong>It is asked every time.</strong> Having said yes before, or being a couple, engaged or married, doesn't replace consent.</li>
             <li><strong>You ask too.</strong> If you're not sure, stop and ask: <q>Do you want this?</q> If the answer isn't a clear yes, don't go on.</li>
-            <li><strong>Age:</strong> in law the consent of someone who has not turned 15 isn't valid. For ages 15–18 see <a href="#cinsel-18">this topic</a>.</li>
-            <li><strong>If something happened without your consent</strong>, read <a href="#iliski-taciz">what to do here</a>. It isn't your fault.</li>
+            <li><strong>Age:</strong> in law the consent of someone who has not turned 15 isn't valid. For ages 15–18 see <a href="#cinsel-18">"If you are under 18"</a>.</li>
+            <li><strong>If something happened without your consent</strong>, read what to do under <a href="#iliski-taciz">"If you were harassed or sexually assaulted"</a>. It isn't your fault.</li>
           </ul>
           <details class="srcs"><summary>Sources (2)</summary><p class="src"><a href="https://www.nhs.uk/live-well/sexual-health/help-after-rape-and-sexual-assault/">NHS, Consent</a> · <a href="https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5237.pdf">Turkish Penal Code, articles 103 and 104 (Turkish)</a></p></details>
         </div>
@@ -1969,7 +1967,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
       <h3 class="label">Where can you get help?</h3>
       <ul>
         <li><span class="help__name">Drug Helpline (Ministry of Health)</span><a class="tel" href="tel:191">ALO 191</a><small>24/7, free from landlines. Both users and their families can call.</small></li>
-        <li><span class="help__name">Yeşilay Helpline (YEDAM)</span><a class="tel" href="tel:115">115</a><small>Free. Free psychological support and appointments for ages 12 and over. <a href="https://www.yedam.org.tr/iletisim">Branches</a></small></li>
+        <li><span class="help__name">Yeşilay Helpline (YEDAM)</span><a class="tel" href="tel:115">115</a><small>Free. Free psychological support and appointments for ages 12 and over. <a href="https://www.yedam.org.tr/iletisim">YEDAM branches</a></small></li>
         <li><span class="help__name">AMATEM / ÇEMATEM</span><a class="tel" href="tel:182">ALO 182</a><small>Addiction treatment centres of state hospitals. ÇEMATEM is for children and adolescents. Book through ALO 191 or ALO 182 (MHRS).</small></li>
         <li><span class="help__name">To quit smoking</span><a class="tel" href="tel:171">ALO 171</a><small>Ministry of Health Quit Smoking Line, free.</small></li>
         <li><span class="help__name">Overdose, unconsciousness</span><a class="tel" href="tel:112">112</a><small>Call without waiting.</small></li>
@@ -2161,7 +2159,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
           <ul class="d">
             <li>A <strong>scholarship</strong> (burs) is not paid back; a <strong>student loan</strong> (kredi) is repaid later. You apply for both to the Ministry of Youth and Sports through e-Devlet.</li>
             <li><strong>Don't miss the date.</strong> Applications open once a year for a short time. When you get into university, follow the Ministry's announcements.</li>
-            <li>For a <strong>dormitory</strong>, see <a href="#aile-ayrilmak">this topic</a>.</li>
+            <li>For a <strong>dormitory</strong>, see <a href="#aile-ayrilmak">"If you are thinking of leaving your family"</a>.</li>
           </ul>
           <p class="src">Source: <a href="https://www.turkiye.gov.tr/genclik-ve-spor-bakanligi">e-Devlet, Ministry of Youth and Sports services (Turkish)</a></p>
         </div>
@@ -2203,8 +2201,8 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <tbody>
           <tr><th scope="row">Life in danger, thoughts of harming yourself</th><td data-label="Where">Emergency Call Centre</td><td data-label="Number"><a class="tel" href="tel:112">112</a></td><td data-label="Note">7/24</td></tr>
           <tr><th scope="row">Violence (physical, psychological, sexual, economic)</th><td data-label="Where">Violence Helpline</td><td data-label="Number"><a class="tel" href="tel:183">ALO 183</a></td><td data-label="Note">24/7, free. WhatsApp: <a href="https://wa.me/905011830183">0501 183 0 183</a></td></tr>
-          <tr><th scope="row">Harassment, sexual assault, rape</th><td data-label="Where">Hospital emergency department, police or prosecutor; ALO 183 for advice</td><td data-label="Number"><a class="tel" href="tel:112">112</a></td><td data-label="Note">If possible without washing; first 72 hours. <a href="#iliski-taciz">Step by step</a></td></tr>
-          <tr><th scope="row">Forced or early marriage</th><td data-label="Where">Violence Helpline</td><td data-label="Number"><a class="tel" href="tel:183">ALO 183</a></td><td data-label="Note">If the danger is close, 112. <a href="#siddet-evlilik">Step by step</a></td></tr>
+          <tr><th scope="row">Harassment, sexual assault, rape</th><td data-label="Where">Hospital emergency department, police or prosecutor; ALO 183 for advice</td><td data-label="Number"><a class="tel" href="tel:112">112</a></td><td data-label="Note">If possible without washing; first 72 hours. <a href="#iliski-taciz" aria-label="Step by step: harassment and sexual assault">Step by step</a></td></tr>
+          <tr><th scope="row">Forced or early marriage</th><td data-label="Where">Violence Helpline</td><td data-label="Number"><a class="tel" href="tel:183">ALO 183</a></td><td data-label="Note">If the danger is close, 112. <a href="#siddet-evlilik" aria-label="Step by step: forced marriage">Step by step</a></td></tr>
           <tr><th scope="row">Hearing or speech disability</th><td data-label="Where">ALO 183 sign language line</td><td data-label="Number"><a class="tel" href="tel:+905493810183">0549 381 0 183</a></td><td data-label="Note">Video call (Turkish Sign Language); weekdays 08:00–24:00, Saturday 08:00–17:00</td></tr>
           <tr><th scope="row">If you are a foreigner or migrant</th><td data-label="Where">YİMER 157, Foreigners Communication Centre</td><td data-label="Number"><a class="tel" href="tel:157">157</a></td><td data-label="Note">Turkish, English, Arabic, Russian, Persian</td></tr>
           <tr><th scope="row">Blackmail with images, leaks, stalking</th><td data-label="Where">The nearest police station or Chief Public Prosecutor's Office</td><td data-label="Number">For advice <a class="tel" href="tel:183">ALO 183</a></td><td data-label="Note">112 in an emergency. Don't delete evidence, don't send money</td></tr>
@@ -2217,7 +2215,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
           <tr><th scope="row">Anonymous HIV test</th><td data-label="Where">Voluntary Counselling and Testing Centre</td><td data-label="Number"><a href="https://hsgm.saglik.gov.tr/depo/birimler/bulasici-hastaliklar-ve-erken-uyari-db/Dokumanlar/Istatistikler/HIV_AIDS_Istatistikleri.pdf">Ministry's list</a></td><td data-label="Note">No ID needed, free</td></tr>
           <tr><th scope="row">A question about sexual health</th><td data-label="Where">TAP Foundation Information Line</td><td data-label="Number"><a class="tel" href="tel:4446539">444 65 39</a></td><td data-label="Note">Weekdays 09:00–18:00</td></tr>
           <tr><th scope="row">Uninsured work, child labour</th><td data-label="Where">Labour and Social Security line</td><td data-label="Number"><a class="tel" href="tel:170">ALO 170</a></td><td data-label="Note">Complaints and information</td></tr>
-          <tr><th scope="row">Scammed online</th><td data-label="Where">Your bank, then the police or prosecutor</td><td data-label="Number">Your bank's number</td><td data-label="Note"><a href="#hayat-dolandiricilik">Step by step</a></td></tr>
+          <tr><th scope="row">Scammed online</th><td data-label="Where">Your bank, then the police or prosecutor</td><td data-label="Number">Your bank's number</td><td data-label="Note"><a href="#hayat-dolandiricilik" aria-label="Step by step: scams">Step by step</a></td></tr>
           <tr><th scope="row">Free lawyer</th><td data-label="Where">Bar Association Legal Aid Office</td><td data-label="Number">The bar in your province</td><td data-label="Note">With proof of income</td></tr>
           <tr><th scope="row">Financial hardship</th><td data-label="Where">Social Aid Line</td><td data-label="Number"><a class="tel" href="tel:144">ALO 144</a></td><td data-label="Note">Weekdays 08:00–19:00, free</td></tr>
         </tbody>
@@ -2405,7 +2403,6 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   });
   document.addEventListener("keydown", function (e) {
     var t = e.target.tagName;
-    if (e.key === "/" && !/INPUT|TEXTAREA/.test(t) && !$("dialog[open]")) { e.preventDefault(); openSheet("search-dlg"); }
   });
 
   /* telefonda başlıklar katlanır: dokununca açılır. Sayfada bul (Ctrl+F) kapalı metni de bulur ve açar */

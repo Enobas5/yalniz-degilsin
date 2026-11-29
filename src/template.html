@@ -117,13 +117,13 @@ ul.d + ol.n { margin-top: 1.4em; }
 
 /* ---------- üst çubuk ---------- */
 .bar {
-  position: sticky; top: 0; z-index: 30; height: var(--bar);
-  display: flex; align-items: center; gap: 28px; padding-inline: var(--margin);
+  position: sticky; top: 0; z-index: 30; min-height: var(--bar);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; padding-inline: var(--margin);
   background: var(--bg); border-bottom: 1px solid var(--rule);
 }
 .wordmark { font-family: var(--serif); font-size: 1.5rem; line-height: 1; text-decoration: none; white-space: nowrap; letter-spacing: -0.01em; }
 .menu { flex: 1; display: flex; justify-content: flex-end; }
-.menu ul { list-style: none; display: flex; gap: 24px; }
+.menu ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 24px; }
 .menu a {
   display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
   font-size: 0.9375rem; color: var(--muted); text-decoration: none; white-space: nowrap;
@@ -140,7 +140,6 @@ ul.d + ol.n { margin-top: 1.4em; }
 }
 .bar-btn:hover, .theme-toggle:hover { color: var(--text); }
 .bar-btn svg { width: 16px; height: 16px; }
-.bar-btn kbd { font: 500 0.75rem var(--font); padding: 1px 6px; border: 1px solid var(--rule-strong); border-radius: 4px; }
 .theme-toggle { padding-left: 24px; border-left: 1px solid var(--rule); }
 .lang { flex: none; display: inline-flex; align-items: center; min-height: 44px; font-size: 0.9375rem; white-space: nowrap; color: var(--text-2); text-decoration: none; }
 .lang:hover { color: var(--text); text-decoration: underline; }
@@ -501,8 +500,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   .menu a, .bar-btn, .bar .theme-toggle, .lang, .bar .exit { font-size: 0.875rem; }
   .menu a { gap: 5px; }
   .menu .ico { width: 16px; height: 16px; }
-  .bar-btn kbd { display: none; }
-  .bar .theme-toggle { padding-left: 14px; }
+    .bar .theme-toggle { padding-left: 14px; }
 }
 @media (min-width: 1190.02px) and (max-width: 1345px) {
   .bar { gap: 12px; padding-inline: 24px; }
@@ -546,7 +544,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   .dock button, .dock a {
     display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
     border: 0; background: none; color: var(--muted); text-decoration: none; cursor: pointer;
-    font: 500 0.6875rem var(--font); letter-spacing: 0.02em; position: relative;
+    font: 500 0.75rem var(--font); letter-spacing: 0.01em; position: relative;
   }
   .dock svg { width: 22px; height: 22px; }
   .dock [aria-expanded="true"], .dock button:active { color: var(--text); }
@@ -635,7 +633,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
       <li data-c="rehber"><a href="#rehber"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9 10.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg>Rehber</a></li>
     </ul>
   </nav>
-  <button class="bar-btn" type="button" data-open="search-dlg" aria-haspopup="dialog"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5" stroke-linecap="round"/></svg><span>Ara</span><kbd>/</kbd></button>
+  <button class="bar-btn" type="button" data-open="search-dlg" aria-haspopup="dialog"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5" stroke-linecap="round"/></svg><span>Ara</span></button>
   <button class="theme-toggle" type="button" id="theme">Açık tema</button>
   <a class="lang" id="lang" data-lang href="{{ALT_HREF}}" hreflang="{{ALT_LANG}}" lang="{{ALT_LANG}}">{{ALT_NAME}}</a>
   <a class="exit" id="quick-exit" data-exit href="https://www.google.com/search?q=hava+durumu" rel="noreferrer">Hızlı çık</a>
@@ -819,7 +817,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
             <li><strong>Cinsel istismar:</strong> Hastanelerdeki Çocuk İzlem Merkezlerinde (ÇİM) ifade, muayene ve diğer işlemler tek bir yerde, uzmanlar eşliğinde yapılır. Böylece yaşadığını defalarca anlatmak zorunda kalmazsın.</li>
             <li><strong>Hayati tehlike:</strong> <a href="tel:112">112</a>.</li>
           </ul>
-          <p><strong>18 yaşından büyüksen</strong> <a href="#iliski-hukuk">Taciz ve şiddet bölümündeki</a> 6284 sayılı Kanun hakları senin için de geçerli. Bu kanun çocukları da yetişkin aile bireylerini de ev içi şiddete karşı koruyor. ŞÖNİM ve ALO 183 bu konuda da yardımcı olur.</p>
+          <p><strong>18 yaşından büyüksen</strong> <a href="#iliski-hukuk">"Hukuki haklarını bil" başlığındaki</a> 6284 sayılı Kanun hakları senin için de geçerli. Bu kanun çocukları da yetişkin aile bireylerini de ev içi şiddete karşı koruyor. ŞÖNİM ve ALO 183 bu konuda da yardımcı olur.</p>
           <p class="src">Kaynak: <a href="https://hsgm.saglik.gov.tr/depo/Mevzuat/Kanunlar/Cocuk_Koruma_Kanunu_5395.pdf">5395 sayılı Çocuk Koruma Kanunu</a> · <a href="https://aile.gov.tr/sss/cocuk-hizmetleri-genel-mudurlugu/koruyucu-ve-onleyici-hizmetler/">Bakanlık, Çocuk İzlem Merkezleri</a></p>
         </div>
       </div>
@@ -928,7 +926,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
             <li><strong>Sık ve kısa molalar ver.</strong> Saatlerce ara vermeden çalışmak hem odağını bozar hem kaygını artırır.</li>
             <li><strong>Uyu.</strong> Gençlerin çoğunun gecede 8–10 saat uykuya ihtiyacı var.</li>
             <li><strong>Anlamadığını sor.</strong> Ezberlemek yerine öğretmeninden ya da arkadaşından yardım iste.</li>
-            <li><strong>Konuş.</strong> Evde baskı varsa ya da başa çıkamıyorsan okul rehber öğretmenine anlat. Umutsuzluk ağır basıyorsa <a href="#ruh-kriz">bu başlığa</a> bak.</li>
+            <li><strong>Konuş.</strong> Evde baskı varsa ya da başa çıkamıyorsan okul rehber öğretmenine anlat. Umutsuzluk ağır basıyorsa <a href="#ruh-kriz">kendine zarar verme başlığına</a> bak.</li>
           </ul>
           <p class="src">Kaynak: <a href="https://www.nhs.uk/mental-health/children-and-young-adults/help-for-teenagers-young-adults-and-students/tips-on-preparing-for-exams/">NHS, Sınava hazırlık</a> · <a href="https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/help-your-child-beat-exam-stress/">NHS, Sınav stresi</a></p>
         </div>
@@ -971,7 +969,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
             <li><strong>Konuş.</strong> Bir arkadaşın, yakının ya da öğretmeninle onun hakkında konuşabilirsin.</li>
             <li><strong>Küçük hedefler koy.</strong> Her şeyi bir anda yapmaya çalışma. Yemek, uyku ve biraz hareket yeter.</li>
             <li><strong>Acıyı alkol, sigara, madde ya da kumarla bastırma.</strong> Ruh sağlığını daha kötü etkiler.</li>
-            <li><strong>Yardım al.</strong> Günlük hayatını sürdüremiyorsan aile hekimine, ALO 182'ye ya da okul rehber öğretmenine başvur. Yaşamak istemediğini düşünüyorsan <a href="#ruh-kriz">hemen buraya bak</a>.</li>
+            <li><strong>Yardım al.</strong> Günlük hayatını sürdüremiyorsan aile hekimine, ALO 182'ye ya da okul rehber öğretmenine başvur. Yaşamak istemediğini düşünüyorsan hemen <a href="#ruh-kriz">kendine zarar verme başlığına</a> bak.</li>
           </ul>
           <p class="src">Kaynak: <a href="https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/">NHS, Yas ve kayıp</a></p>
         </div>
@@ -1298,8 +1296,8 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
             <li><strong>Geri alınabilir.</strong> Başta evet desen de istediğin an vazgeçebilirsin.</li>
             <li><strong>Her seferinde yeniden sorulur.</strong> Daha önce evet demiş olman ya da sevgili, nişanlı, evli olmanız rıza yerine geçmez.</li>
             <li><strong>Sen de sor.</strong> Emin değilsen dur ve sor: <q>Bunu istiyor musun?</q> Cevap net bir evet değilse devam etme.</li>
-            <li><strong>Yaş:</strong> 15 yaşını doldurmamış birinin rızası yasada geçerli değildir. 15–18 yaş için <a href="#cinsel-18">bu başlığa</a> bak.</li>
-            <li><strong>Rızan olmadan bir şey yaşadıysan</strong> <a href="#iliski-taciz">ne yapacağını buradan</a> okuyabilirsin. Senin suçun değil.</li>
+            <li><strong>Yaş:</strong> 15 yaşını doldurmamış birinin rızası yasada geçerli değildir. 15–18 yaş için <a href="#cinsel-18">"18 yaşından küçüksen" başlığına</a> bak.</li>
+            <li><strong>Rızan olmadan bir şey yaşadıysan</strong> ne yapacağını <a href="#iliski-taciz">"Taciz ya da cinsel saldırıya uğradıysan" başlığında</a> okuyabilirsin. Senin suçun değil.</li>
           </ul>
           <p class="src">Kaynak: <a href="https://www.nhs.uk/live-well/sexual-health/help-after-rape-and-sexual-assault/">NHS, Rıza</a> · <a href="https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5237.pdf">Türk Ceza Kanunu, madde 103 ve 104</a></p>
         </div>
@@ -1584,7 +1582,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
       <h3 class="label">Nereye başvurabilirsin?</h3>
       <ul>
         <li><span class="help__name">Uyuşturucu Danışma Hattı (Sağlık Bakanlığı)</span><a class="tel" href="tel:191">ALO 191</a><small>7/24, sabit hatlardan ücretsiz. Kullanan kişi de ailesi de arayabilir.</small></li>
-        <li><span class="help__name">Yeşilay Danışma Hattı (YEDAM)</span><a class="tel" href="tel:115">115</a><small>Ücretsiz. 12 yaş ve üzeri için ücretsiz psikolojik destek ve randevu. <a href="https://www.yedam.org.tr/iletisim">Şubeler</a></small></li>
+        <li><span class="help__name">Yeşilay Danışma Hattı (YEDAM)</span><a class="tel" href="tel:115">115</a><small>Ücretsiz. 12 yaş ve üzeri için ücretsiz psikolojik destek ve randevu. <a href="https://www.yedam.org.tr/iletisim">YEDAM şubeleri</a></small></li>
         <li><span class="help__name">AMATEM / ÇEMATEM</span><a class="tel" href="tel:182">ALO 182</a><small>Devlet hastanelerinin bağımlılık tedavi merkezleri. ÇEMATEM çocuk ve ergenler için. Randevu ALO 191 ya da ALO 182'den (MHRS).</small></li>
         <li><span class="help__name">Sigarayı bırakmak için</span><a class="tel" href="tel:171">ALO 171</a><small>Sağlık Bakanlığı Sigara Bırakma Danışma Hattı, ücretsiz.</small></li>
         <li><span class="help__name">Aşırı doz, bilinç kaybı</span><a class="tel" href="tel:112">112</a><small>Beklemeden ara.</small></li>
@@ -1776,7 +1774,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
           <ul class="d">
             <li><strong>Burs</strong> karşılıksızdır, <strong>öğrenim kredisi</strong> ise sonra geri ödenir. İkisine de Gençlik ve Spor Bakanlığı'na e-Devlet üzerinden başvurulur.</li>
             <li><strong>Tarihi kaçırma.</strong> Başvuru yılda bir kez, kısa süre açık kalır. Üniversiteyi kazandığında Bakanlığın duyurularını takip et.</li>
-            <li><strong>Yurt</strong> için <a href="#aile-ayrilmak">bu başlığa</a> bak.</li>
+            <li><strong>Yurt</strong> için <a href="#aile-ayrilmak">"Ailenden ayrılmayı düşünüyorsan" başlığına</a> bak.</li>
           </ul>
           <p class="src">Kaynak: <a href="https://www.turkiye.gov.tr/genclik-ve-spor-bakanligi">e-Devlet, Gençlik ve Spor Bakanlığı hizmetleri</a></p>
         </div>
@@ -1818,8 +1816,8 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <tbody>
           <tr><th scope="row">Hayati tehlike, kendine zarar verme düşüncesi</th><td data-label="Nereye">Acil Çağrı Merkezi</td><td data-label="Numara"><a class="tel" href="tel:112">112</a></td><td data-label="Not">7/24</td></tr>
           <tr><th scope="row">Şiddet (fiziksel, psikolojik, cinsel, ekonomik)</th><td data-label="Nereye">Şiddetle Mücadele Hattı</td><td data-label="Numara"><a class="tel" href="tel:183">ALO 183</a></td><td data-label="Not">7/24, ücretsiz. WhatsApp: <a href="https://wa.me/905011830183">0501 183 0 183</a></td></tr>
-          <tr><th scope="row">Taciz, cinsel saldırı, tecavüz</th><td data-label="Nereye">Hastane acil servisi, karakol ya da savcılık; danışmak için ALO 183</td><td data-label="Numara"><a class="tel" href="tel:112">112</a></td><td data-label="Not">Mümkünse yıkanmadan; ilk 72 saat. <a href="#iliski-taciz">Adım adım</a></td></tr>
-          <tr><th scope="row">Zorla ya da erken yaşta evlendirme</th><td data-label="Nereye">Şiddetle Mücadele Hattı</td><td data-label="Numara"><a class="tel" href="tel:183">ALO 183</a></td><td data-label="Not">Tehlike yakınsa 112. <a href="#siddet-evlilik">Adım adım</a></td></tr>
+          <tr><th scope="row">Taciz, cinsel saldırı, tecavüz</th><td data-label="Nereye">Hastane acil servisi, karakol ya da savcılık; danışmak için ALO 183</td><td data-label="Numara"><a class="tel" href="tel:112">112</a></td><td data-label="Not">Mümkünse yıkanmadan; ilk 72 saat. <a href="#iliski-taciz" aria-label="Adım adım: taciz ve cinsel saldırı">Adım adım</a></td></tr>
+          <tr><th scope="row">Zorla ya da erken yaşta evlendirme</th><td data-label="Nereye">Şiddetle Mücadele Hattı</td><td data-label="Numara"><a class="tel" href="tel:183">ALO 183</a></td><td data-label="Not">Tehlike yakınsa 112. <a href="#siddet-evlilik" aria-label="Adım adım: zorla evlendirme">Adım adım</a></td></tr>
           <tr><th scope="row">İşitme ya da konuşma engeli</th><td data-label="Nereye">ALO 183 işaret dili hattı</td><td data-label="Numara"><a class="tel" href="tel:+905493810183">0549 381 0 183</a></td><td data-label="Not">Görüntülü görüşme; hafta içi 08.00–24.00, cumartesi 08.00–17.00</td></tr>
           <tr><th scope="row">Yabancı ya da göçmensen</th><td data-label="Nereye">YİMER 157, Yabancılar İletişim Merkezi</td><td data-label="Numara"><a class="tel" href="tel:157">157</a></td><td data-label="Not">Türkçe, İngilizce, Arapça, Rusça, Farsça</td></tr>
           <tr><th scope="row">Görüntüyle şantaj, ifşa, ısrarlı takip</th><td data-label="Nereye">En yakın karakol ya da Cumhuriyet Başsavcılığı</td><td data-label="Numara">Danışmak için <a class="tel" href="tel:183">ALO 183</a></td><td data-label="Not">Acil tehlikede 112. Delilleri silme, para gönderme</td></tr>
@@ -1832,7 +1830,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
           <tr><th scope="row">Anonim HIV testi</th><td data-label="Nereye">Gönüllü Danışmanlık ve Test Merkezi</td><td data-label="Numara"><a href="https://hsgm.saglik.gov.tr/depo/birimler/bulasici-hastaliklar-ve-erken-uyari-db/Dokumanlar/Istatistikler/HIV_AIDS_Istatistikleri.pdf">Bakanlık listesi</a></td><td data-label="Not">Kimlik gerekmez, ücretsiz</td></tr>
           <tr><th scope="row">Cinsel sağlık sorusu</th><td data-label="Nereye">TAP Vakfı Bilgi Hattı</td><td data-label="Numara"><a class="tel" href="tel:4446539">444 65 39</a></td><td data-label="Not">Hafta içi 09.00–18.00</td></tr>
           <tr><th scope="row">Sigortasız çalıştırılma, çocuk işçiliği</th><td data-label="Nereye">Çalışma ve Sosyal Güvenlik hattı</td><td data-label="Numara"><a class="tel" href="tel:170">ALO 170</a></td><td data-label="Not">Şikâyet ve bilgi</td></tr>
-          <tr><th scope="row">İnternette dolandırılma</th><td data-label="Nereye">Bankan, sonra karakol ya da savcılık</td><td data-label="Numara">Bankanın numarası</td><td data-label="Not"><a href="#hayat-dolandiricilik">Adım adım</a></td></tr>
+          <tr><th scope="row">İnternette dolandırılma</th><td data-label="Nereye">Bankan, sonra karakol ya da savcılık</td><td data-label="Numara">Bankanın numarası</td><td data-label="Not"><a href="#hayat-dolandiricilik" aria-label="Adım adım: dolandırıcılık">Adım adım</a></td></tr>
           <tr><th scope="row">Ücretsiz avukat</th><td data-label="Nereye">Baro Adli Yardım Bürosu</td><td data-label="Numara">İlindeki baro</td><td data-label="Not">Gelir belgesiyle</td></tr>
           <tr><th scope="row">Maddi zorluk</th><td data-label="Nereye">Sosyal Yardım Hattı</td><td data-label="Numara"><a class="tel" href="tel:144">ALO 144</a></td><td data-label="Not">Hafta içi 08.00–19.00, ücretsiz</td></tr>
         </tbody>
@@ -2019,7 +2017,6 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   });
   document.addEventListener("keydown", function (e) {
     var t = e.target.tagName;
-    if (e.key === "/" && !/INPUT|TEXTAREA/.test(t) && !$("dialog[open]")) { e.preventDefault(); openSheet("search-dlg"); }
   });
 
   /* telefonda başlıklar katlanır: dokununca açılır. Sayfada bul (Ctrl+F) kapalı metni de bulur ve açar */
