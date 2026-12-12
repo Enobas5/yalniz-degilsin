@@ -252,7 +252,7 @@ h2 {
   font-family: var(--serif); font-weight: 400; font-size: clamp(1.75rem, 2.6vw, 2.25rem); line-height: 1.1; letter-spacing: -0.01em;
   color: var(--text); margin-bottom: 20px; text-wrap: balance; }
 .block > h3::before {
-  content: counter(sub, decimal-leading-zero);
+  content: counter(sub);
   position: absolute; left: calc((var(--label) + var(--gap)) * -1); top: 0.12em;
   font-size: 1.125rem; color: var(--c);
 }
@@ -710,7 +710,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="aile" class="chapter grid" data-c="aile" aria-labelledby="aile-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span class="chapter__num">01</span><span class="chapter__name">Family</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span class="chapter__num">1</span><span class="chapter__name">Family</span></p>
         <h2 id="aile-baslik">Your family may be incomplete or difficult. Your future isn't.</h2>
         <p class="chapter__lead">Growing up without a father or mother, not getting along with your family, or having no one at home to teach you things is very common. It affects you in some way, but it doesn't decide your fate.</p>
       </header>
@@ -719,7 +719,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">81 provinces</span><span class="glance__txt">free family and individual counselling at Social Service Centres</span></li>
         <li><span class="glance__big">7/24</span><span class="glance__txt">ALO 183: free line for abuse, neglect and domestic violence</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Family: in this section"><span class="jump__t">In this section</span><a href="#aile-1"><b>01</b>What changes when a parent is missing?</a><a href="#aile-haklar"><b>02</b>If your mother or father isn't with you: your rights</a><a href="#aile-3"><b>03</b>You can choose your own role model</a><a href="#aile-sinir"><b>04</b>If you don't get along with your family: setting boundaries</a><a href="#aile-5"><b>05</b>What nobody taught you at home: who can you ask?</a><a href="#aile-ayrilmak"><b>06</b>If you are thinking of leaving your family</a><a href="#aile-siddet"><b>07</b>If there is violence or neglect at home</a></nav>
+      <nav class="jump fade-up" aria-label="Family: in this section"><span class="jump__t">In this section</span><a href="#aile-1"><b>1</b>What changes when a parent is missing?</a><a href="#aile-haklar"><b>2</b>If your mother or father isn't with you: your rights</a><a href="#aile-3"><b>3</b>You can choose your own role model</a><a href="#aile-sinir"><b>4</b>If you don't get along with your family: setting boundaries</a><a href="#aile-5"><b>5</b>What nobody taught you at home: who can you ask?</a><a href="#aile-ayrilmak"><b>6</b>If you are thinking of leaving your family</a><a href="#aile-siddet"><b>7</b>If there is violence or neglect at home</a></nav>
     </div>
 
     <div class="blocks">
@@ -845,7 +845,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="ruh" class="chapter grid" data-c="ruh" aria-labelledby="ruh-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12C12 8 9 6 4.5 6c0 4 3 6 7.5 6z"/><path d="M12 10c0-3.6 2.6-6 7-6 0 3.6-2.6 6-7 6z"/></svg><span class="chapter__num">02</span><span class="chapter__name">Mental health</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12C12 8 9 6 4.5 6c0 4 3 6 7.5 6z"/><path d="M12 10c0-3.6 2.6-6 7-6 0 3.6-2.6 6-7 6z"/></svg><span class="chapter__num">2</span><span class="chapter__name">Mental health</span></p>
         <h2 id="ruh-baslik">Your mind can break too. That isn't weakness.</h2>
         <p class="chapter__lead">If you broke your arm, nobody would tell you to "pull yourself together". A break doesn't heal straight by itself; you see a doctor. Depression and anxiety are the same: not a matter of willpower, but treatable health problems. Both get better. Both need care.</p>
       </header>
@@ -854,7 +854,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">2 weeks</span><span class="glance__txt">of feeling low nearly every day can be a sign of depression</span></li>
         <li><span class="glance__big">ALO 182</span><span class="glance__txt">call to book an appointment with a state hospital's mental health department</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Mental health: in this section"><span class="jump__t">In this section</span><a href="#ruh-kriz"><b>01</b>If you are thinking of harming yourself or ending your life</a><a href="#ruh-arkadas"><b>02</b>If you are worried about a friend</a><a href="#ruh-3"><b>03</b>This is not your fault</a><a href="#ruh-4"><b>04</b>The difference between sadness and depression</a><a href="#ruh-yaygin"><b>05</b>The most common mental health conditions and their signs</a><a href="#ruh-etiket"><b>06</b>A diagnosis isn't a label or a trend</a><a href="#ruh-damga"><b>07</b>Don't shut out people with mental health conditions</a><a href="#ruh-sevgili"><b>08</b>If your partner or a close friend has a mental health problem</a><a href="#ruh-panik"><b>09</b>If you are having a panic attack</a><a href="#ruh-sinav"><b>10</b>Exam anxiety</a><a href="#ruh-yalnizlik"><b>11</b>If you feel lonely</a><a href="#ruh-yeme"><b>12</b>If you are at war with food and your body</a><a href="#ruh-yas"><b>13</b>If you have lost someone</a><a href="#ruh-14"><b>14</b>Psychologist or psychiatrist?</a><a href="#ruh-15"><b>15</b>What happens at the first appointment?</a></nav>
+      <nav class="jump fade-up" aria-label="Mental health: in this section"><span class="jump__t">In this section</span><a href="#ruh-kriz"><b>1</b>If you are thinking of harming yourself or ending your life</a><a href="#ruh-arkadas"><b>2</b>If you are worried about a friend</a><a href="#ruh-3"><b>3</b>This is not your fault</a><a href="#ruh-4"><b>4</b>The difference between sadness and depression</a><a href="#ruh-yaygin"><b>5</b>The most common mental health conditions and their signs</a><a href="#ruh-etiket"><b>6</b>A diagnosis isn't a label or a trend</a><a href="#ruh-damga"><b>7</b>Don't shut out people with mental health conditions</a><a href="#ruh-sevgili"><b>8</b>If your partner or a close friend has a mental health problem</a><a href="#ruh-panik"><b>9</b>If you are having a panic attack</a><a href="#ruh-sinav"><b>10</b>Exam anxiety</a><a href="#ruh-yalnizlik"><b>11</b>If you feel lonely</a><a href="#ruh-yeme"><b>12</b>If you are at war with food and your body</a><a href="#ruh-yas"><b>13</b>If you have lost someone</a><a href="#ruh-14"><b>14</b>Psychologist or psychiatrist?</a><a href="#ruh-15"><b>15</b>What happens at the first appointment?</a></nav>
     </div>
 
     <div class="blocks">
@@ -1168,7 +1168,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="iliski" class="chapter grid" data-c="iliski" aria-labelledby="iliski-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg><span class="chapter__num">03</span><span class="chapter__name">Relationships</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg><span class="chapter__num">3</span><span class="chapter__name">Relationships</span></p>
         <h2 id="iliski-baslik">Love doesn't make you smaller. If it does, it isn't love.</h2>
         <p class="chapter__lead">Someone who grew up in a loveless or harsh home may take being controlled for "caring" and jealousy for "love". Knowing that what you live through has a name is the first step to seeing it.</p>
       </header>
@@ -1177,7 +1177,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">Repetition</span><span class="glance__txt">is the real sign: not once, but a behaviour that keeps repeating</span></li>
         <li><span class="glance__big">ALO 183</span><span class="glance__txt">you can call 24/7 for psychological violence too</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Relationships: in this section"><span class="jump__t">In this section</span><a href="#iliski-1"><b>01</b>Glossary of terms</a><a href="#iliski-2"><b>02</b>How do you get out of these and heal?</a></nav>
+      <nav class="jump fade-up" aria-label="Relationships: in this section"><span class="jump__t">In this section</span><a href="#iliski-1"><b>1</b>Glossary of terms</a><a href="#iliski-2"><b>2</b>How do you get out of these and heal?</a></nav>
     </div>
 
     <div class="blocks">
@@ -1403,7 +1403,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="siddet" class="chapter grid" data-c="siddet" aria-labelledby="siddet-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="m5.7 5.7 3.8 3.8M14.5 14.5l3.8 3.8M18.3 5.7l-3.8 3.8M9.5 14.5l-3.8 3.8"/></svg><span class="chapter__num">04</span><span class="chapter__name">Harassment and violence</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="m5.7 5.7 3.8 3.8M14.5 14.5l3.8 3.8M18.3 5.7l-3.8 3.8M9.5 14.5l-3.8 3.8"/></svg><span class="chapter__num">4</span><span class="chapter__name">Harassment and violence</span></p>
         <h2 id="siddet-baslik">What was done to you is not your fault.</h2>
         <p class="chapter__lead">Harassment, assault, bullying, stalking or forced marriage. Whoever did it and whenever it happened, you can ask for help. Here you'll find what to do first, your rights and places that will listen.</p>
       </header>
@@ -1412,7 +1412,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">6284</span><span class="glance__txt">is the law that also covers psychological violence; it protects women, children and family members</span></li>
         <li><span class="glance__big">WhatsApp</span><span class="glance__txt">if you can't speak aloud, you can write to ALO 183: 0501 183 0 183</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Harassment and violence: in this section"><span class="jump__t">In this section</span><a href="#iliski-taciz"><b>01</b>If you were harassed or sexually assaulted</a><a href="#iliski-taciz-yasa"><b>02</b>Your rights after harassment and sexual assault</a><a href="#iliski-taciz-arkadas"><b>03</b>If someone tells you about harassment or assault</a><a href="#siddet-evlilik"><b>04</b>If they want to marry you off by force or too young</a><a href="#iliski-zorbalik"><b>05</b>Bullying at school and online</a><a href="#iliski-hukuk"><b>06</b>Know your legal rights</a></nav>
+      <nav class="jump fade-up" aria-label="Harassment and violence: in this section"><span class="jump__t">In this section</span><a href="#iliski-taciz"><b>1</b>If you were harassed or sexually assaulted</a><a href="#iliski-taciz-yasa"><b>2</b>Your rights after harassment and sexual assault</a><a href="#iliski-taciz-arkadas"><b>3</b>If someone tells you about harassment or assault</a><a href="#siddet-evlilik"><b>4</b>If they want to marry you off by force or too young</a><a href="#iliski-zorbalik"><b>5</b>Bullying at school and online</a><a href="#iliski-hukuk"><b>6</b>Know your legal rights</a></nav>
     </div>
 
     <div class="blocks">
@@ -1543,7 +1543,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="cinsel" class="chapter grid" data-c="cinsel" aria-labelledby="cinsel-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 19 6v5c0 4.6-3 8.3-7 10-4-1.7-7-5.4-7-10V6z"/><path d="M12 9v6M9 12h6"/></svg><span class="chapter__num">05</span><span class="chapter__name">Sexual health</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 19 6v5c0 4.6-3 8.3-7 10-4-1.7-7-5.4-7-10V6z"/><path d="M12 9v6M9 12h6"/></svg><span class="chapter__num">5</span><span class="chapter__name">Sexual health</span></p>
         <h2 id="cinsel-baslik">Sexual health is health too. There is no shame in asking.</h2>
         <p class="chapter__lead">Some infections spread not only through sex but also by skin contact, shared razors and towels, or blood. Most are fully cured with medicine, and those that aren't can be controlled. The real danger is being too embarrassed to see a doctor.</p>
       </header>
@@ -1552,7 +1552,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">4 / 8</span><span class="glance__txt">four of the eight most common infections are fully cured with medicine</span></li>
         <li><span class="glance__big">Anonymous</span><span class="glance__txt">free HIV testing without ID at GDTM centres</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Sexual health: in this section"><span class="jump__t">In this section</span><a href="#beden-ergenlik"><b>01</b>Your body is changing: is this normal?</a><a href="#beden-adet"><b>02</b>Your first period and after</a><a href="#cinsel-riza"><b>03</b>What is consent?</a><a href="#cinsel-1"><b>04</b>Know this first</a><a href="#cinsel-5"><b>05</b>All together: infections</a><a href="#cinsel-6"><b>06</b>How does it not spread?</a><a href="#cinsel-7"><b>07</b>Protection: what does each one do?</a><a href="#cinsel-gebelik"><b>08</b>Preventing pregnancy and the morning-after pill</a><a href="#cinsel-18"><b>09</b>If you are under 18</a><a href="#cinsel-10"><b>10</b>Free or low-cost options</a></nav>
+      <nav class="jump fade-up" aria-label="Sexual health: in this section"><span class="jump__t">In this section</span><a href="#beden-ergenlik"><b>1</b>Your body is changing: is this normal?</a><a href="#beden-adet"><b>2</b>Your first period and after</a><a href="#cinsel-riza"><b>3</b>What is consent?</a><a href="#cinsel-1"><b>4</b>Know this first</a><a href="#cinsel-5"><b>5</b>All together: infections</a><a href="#cinsel-6"><b>6</b>How does it not spread?</a><a href="#cinsel-7"><b>7</b>Protection: what does each one do?</a><a href="#cinsel-gebelik"><b>8</b>Preventing pregnancy and the morning-after pill</a><a href="#cinsel-18"><b>9</b>If you are under 18</a><a href="#cinsel-10"><b>10</b>Free or low-cost options</a></nav>
     </div>
 
     <div class="blocks">
@@ -1883,7 +1883,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="madde" class="chapter grid" data-c="madde" aria-labelledby="madde-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z"/><path d="m8.5 8.5 7 7"/></svg><span class="chapter__num">06</span><span class="chapter__name">Addiction</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z"/><path d="m8.5 8.5 7 7"/></svg><span class="chapter__num">6</span><span class="chapter__name">Addiction</span></p>
         <h2 id="madde-baslik">There is no drug that "won't do anything".</h2>
         <p class="chapter__lead">The most dangerous sentences about drugs are "once won't hurt", "it's natural, it's harmless" and "I can control it". This section uses official sources to explain why they are wrong. If you have started, the road hasn't ended: treatment is free, and if you apply on your own before an investigation starts, you are not punished for using. Gambling, gaming and screen addiction are at the end of this section.</p>
       </header>
@@ -1892,7 +1892,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">%8,1</span><span class="glance__txt">of people with drug use disorders worldwide, only this share can reach treatment</span></li>
         <li><span class="glance__big">ALO 191</span><span class="glance__txt">Ministry of Health drug helpline: 24 hours, 7 days, free from landlines</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Addiction: in this section"><span class="jump__t">In this section</span><a href="#madde-1"><b>01</b>How does addiction start?</a><a href="#madde-2"><b>02</b>The lies you hear and the truth</a><a href="#madde-3"><b>03</b>From the one thought "lightest" to the heaviest</a><a href="#madde-4"><b>04</b>If a friend gets worse: overdose</a><a href="#madde-birak"><b>05</b>If you want to quit: step by step</a><a href="#madde-6"><b>06</b>Asking for treatment doesn't make you a criminal</a><a href="#madde-7"><b>07</b>What do you say if it's offered to you?</a><a href="#bagimlilik-kumar"><b>08</b>Gambling and online betting</a><a href="#bagimlilik-ekran"><b>09</b>Games, phone and social media</a></nav>
+      <nav class="jump fade-up" aria-label="Addiction: in this section"><span class="jump__t">In this section</span><a href="#madde-1"><b>1</b>How does addiction start?</a><a href="#madde-2"><b>2</b>The lies you hear and the truth</a><a href="#madde-3"><b>3</b>From the one thought "lightest" to the heaviest</a><a href="#madde-4"><b>4</b>If a friend gets worse: overdose</a><a href="#madde-birak"><b>5</b>If you want to quit: step by step</a><a href="#madde-6"><b>6</b>Asking for treatment doesn't make you a criminal</a><a href="#madde-7"><b>7</b>What do you say if it's offered to you?</a><a href="#bagimlilik-kumar"><b>8</b>Gambling and online betting</a><a href="#bagimlilik-ekran"><b>9</b>Games, phone and social media</a></nav>
     </div>
 
     <div class="blocks">
@@ -2115,7 +2115,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="ifade" class="chapter grid" data-c="ifade" aria-labelledby="ifade-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" stroke-width="2.4"/></svg><span class="chapter__num">07</span><span class="chapter__name">Speaking up</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" stroke-width="2.4"/></svg><span class="chapter__num">7</span><span class="chapter__name">Speaking up</span></p>
         <h2 id="ifade-baslik">If speaking is hard for you, there is a mechanism behind it.</h2>
         <p class="chapter__lead">"Be a bit braver" or "go and say hello" is easy to say. But for someone with social anxiety these steps can feel like mountains. It helps to first understand why you feel this way.</p>
       </header>
@@ -2124,7 +2124,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">4 + 6 s</span><span class="glance__txt">breathe in through your nose for 4 seconds, out through your mouth for 6</span></li>
         <li><span class="glance__big">3</span><span class="glance__txt">sentences you can use in hard moments</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Speaking up: in this section"><span class="jump__t">In this section</span><a href="#ifade-1"><b>01</b>Why does avoidance make anxiety grow?</a><a href="#ifade-2"><b>02</b>You build your own ladder</a><a href="#ifade-3"><b>03</b>What happens in your body when you're anxious?</a><a href="#ifade-4"><b>04</b>Ready-made sentences for hard moments</a></nav>
+      <nav class="jump fade-up" aria-label="Speaking up: in this section"><span class="jump__t">In this section</span><a href="#ifade-1"><b>1</b>Why does avoidance make anxiety grow?</a><a href="#ifade-2"><b>2</b>You build your own ladder</a><a href="#ifade-3"><b>3</b>What happens in your body when you're anxious?</a><a href="#ifade-4"><b>4</b>Ready-made sentences for hard moments</a></nav>
     </div>
 
     <div class="blocks">
@@ -2195,7 +2195,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="hayat" class="chapter grid" data-c="hayat" aria-labelledby="hayat-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7 2.5 13a2.5 2.5 0 0 0 5 0z"/><path d="M19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/></svg><span class="chapter__num">08</span><span class="chapter__name">Your rights</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7 2.5 13a2.5 2.5 0 0 0 5 0z"/><path d="M19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/></svg><span class="chapter__num">8</span><span class="chapter__name">Your rights</span></p>
         <h2 id="hayat-baslik">You don't need to be rich to claim your rights.</h2>
         <p class="chapter__lead">If nobody taught you this at home, that's fine. Not knowing isn't shameful; everyone learns somewhere.</p>
       </header>
@@ -2204,7 +2204,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">10 days</span><span class="glance__txt">to object to the bar president if your application is refused</span></li>
         <li><span class="glance__big">ALO 144</span><span class="glance__txt">ask which social aid you can get</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Your rights: in this section"><span class="jump__t">In this section</span><a href="#hayat-avukat"><b>01</b>Free lawyer: legal aid</a><a href="#hayat-para"><b>02</b>If you are in serious financial hardship</a><a href="#hayat-okul"><b>03</b>Problems with school</a><a href="#hayat-is"><b>04</b>Starting a job: insurance and complaints</a><a href="#hayat-cocuk-isci"><b>05</b>If you work and are under 18</a><a href="#hayat-dolandiricilik"><b>06</b>If you were scammed online</a><a href="#hayat-burs"><b>07</b>Scholarships and loans for university</a><a href="#hayat-8"><b>08</b>If you don't know what to do at a government office</a></nav>
+      <nav class="jump fade-up" aria-label="Your rights: in this section"><span class="jump__t">In this section</span><a href="#hayat-avukat"><b>1</b>Free lawyer: legal aid</a><a href="#hayat-para"><b>2</b>If you are in serious financial hardship</a><a href="#hayat-okul"><b>3</b>Problems with school</a><a href="#hayat-is"><b>4</b>Starting a job: insurance and complaints</a><a href="#hayat-cocuk-isci"><b>5</b>If you work and are under 18</a><a href="#hayat-dolandiricilik"><b>6</b>If you were scammed online</a><a href="#hayat-burs"><b>7</b>Scholarships and loans for university</a><a href="#hayat-8"><b>8</b>If you don't know what to do at a government office</a></nav>
     </div>
 
     <div class="blocks">
@@ -2324,7 +2324,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="rehber" class="chapter grid" data-c="rehber" aria-labelledby="rehber-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9 10.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg><span class="chapter__num">09</span><span class="chapter__name">Directory</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9 10.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg><span class="chapter__num">9</span><span class="chapter__name">Directory</span></p>
         <h2 id="rehber-baslik">Where to get help? All in one place.</h2>
         
       </header>

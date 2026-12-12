@@ -252,7 +252,7 @@ h2 {
   font-family: var(--serif); font-weight: 400; font-size: clamp(1.75rem, 2.6vw, 2.25rem); line-height: 1.1; letter-spacing: -0.01em;
   color: var(--text); margin-bottom: 20px; text-wrap: balance; }
 .block > h3::before {
-  content: counter(sub, decimal-leading-zero);
+  content: counter(sub);
   position: absolute; left: calc((var(--label) + var(--gap)) * -1); top: 0.12em;
   font-size: 1.125rem; color: var(--c);
 }
@@ -711,7 +711,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="aile" class="chapter grid" data-c="aile" aria-labelledby="aile-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span class="chapter__num">01</span><span class="chapter__name">Aile</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span class="chapter__num">1</span><span class="chapter__name">Aile</span></p>
         <h2 id="aile-baslik">Ailen eksik ya da zor olabilir. Senin geleceğin eksik değil.</h2>
         <p class="chapter__lead">Babasız ya da annesiz büyümek, ailenle anlaşamamak ya da evde sana bir şeyleri öğretecek birinin olmaması çok yaygın. Bu durumlar seni bir şekilde etkiler ama kaderini belirlemez.</p>
       </header>
@@ -720,7 +720,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">81 il</span><span class="glance__txt">Sosyal Hizmet Merkezlerinde ücretsiz aile ve bireysel danışmanlık</span></li>
         <li><span class="glance__big">7/24</span><span class="glance__txt">ALO 183: istismar, ihmal ve aile içi şiddet için ücretsiz hat</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Aile: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#aile-1"><b>01</b>Bir ebeveynin olmaması ne değiştirir?</a><a href="#aile-haklar"><b>02</b>Annen ya da baban yanında yoksa: hakların</a><a href="#aile-3"><b>03</b>Örnek alacak birini kendin seçebilirsin</a><a href="#aile-sinir"><b>04</b>Ailenle anlaşamıyorsan: sınır koymak</a><a href="#aile-5"><b>05</b>Evde öğretilmeyenler: kime sorarsın?</a><a href="#aile-ayrilmak"><b>06</b>Ailenden ayrılmayı düşünüyorsan</a><a href="#aile-siddet"><b>07</b>Evde şiddet ya da ihmal varsa</a></nav>
+      <nav class="jump fade-up" aria-label="Aile: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#aile-1"><b>1</b>Bir ebeveynin olmaması ne değiştirir?</a><a href="#aile-haklar"><b>2</b>Annen ya da baban yanında yoksa: hakların</a><a href="#aile-3"><b>3</b>Örnek alacak birini kendin seçebilirsin</a><a href="#aile-sinir"><b>4</b>Ailenle anlaşamıyorsan: sınır koymak</a><a href="#aile-5"><b>5</b>Evde öğretilmeyenler: kime sorarsın?</a><a href="#aile-ayrilmak"><b>6</b>Ailenden ayrılmayı düşünüyorsan</a><a href="#aile-siddet"><b>7</b>Evde şiddet ya da ihmal varsa</a></nav>
     </div>
 
     <div class="blocks">
@@ -846,7 +846,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="ruh" class="chapter grid" data-c="ruh" aria-labelledby="ruh-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12C12 8 9 6 4.5 6c0 4 3 6 7.5 6z"/><path d="M12 10c0-3.6 2.6-6 7-6 0 3.6-2.6 6-7 6z"/></svg><span class="chapter__num">02</span><span class="chapter__name">Ruh sağlığı</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12C12 8 9 6 4.5 6c0 4 3 6 7.5 6z"/><path d="M12 10c0-3.6 2.6-6 7-6 0 3.6-2.6 6-7 6z"/></svg><span class="chapter__num">2</span><span class="chapter__name">Ruh sağlığı</span></p>
         <h2 id="ruh-baslik">Ruhun da kırılabilir. Bu bir zayıflık değil.</h2>
         <p class="chapter__lead">Kolun kırılsa kimse sana "kendini toparla" demez. Kırık kendi kendine düzgün kaynamaz, doktora gidersin. Depresyon ve kaygı da aynı şekilde irade meselesi değil, tedavisi olan sağlık sorunlarıdır. İkisi de iyileşir. İkisi de bakım ister.</p>
       </header>
@@ -855,7 +855,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">2 hafta</span><span class="glance__txt">neredeyse her gün süren çöküntü depresyon işareti olabilir</span></li>
         <li><span class="glance__big">ALO 182</span><span class="glance__txt">ara, devlet hastanesinin ruh sağlığı bölümünden randevu al</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Ruh sağlığı: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#ruh-kriz"><b>01</b>Kendine zarar vermeyi ya da hayatına son vermeyi düşünüyorsan</a><a href="#ruh-arkadas"><b>02</b>Bir arkadaşın için endişeleniyorsan</a><a href="#ruh-3"><b>03</b>Bu senin suçun değil</a><a href="#ruh-4"><b>04</b>Üzüntü ile depresyon arasındaki fark</a><a href="#ruh-yaygin"><b>05</b>En sık görülen ruhsal sorunlar ve belirtileri</a><a href="#ruh-etiket"><b>06</b>Tanı bir etiket ya da moda değil</a><a href="#ruh-damga"><b>07</b>Ruhsal sorunu olanları dışlama</a><a href="#ruh-sevgili"><b>08</b>Sevgilin ya da yakın arkadaşın ruhsal bir sorun yaşıyorsa</a><a href="#ruh-panik"><b>09</b>Panik atak geçiriyorsan</a><a href="#ruh-sinav"><b>10</b>Sınav kaygısı</a><a href="#ruh-yalnizlik"><b>11</b>Yalnız hissediyorsan</a><a href="#ruh-yeme"><b>12</b>Yemekle ve bedeninle kavgalıysan</a><a href="#ruh-yas"><b>13</b>Birini kaybettiysen</a><a href="#ruh-14"><b>14</b>Psikolog mu, psikiyatrist mi?</a><a href="#ruh-15"><b>15</b>İlk randevuda ne olur?</a></nav>
+      <nav class="jump fade-up" aria-label="Ruh sağlığı: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#ruh-kriz"><b>1</b>Kendine zarar vermeyi ya da hayatına son vermeyi düşünüyorsan</a><a href="#ruh-arkadas"><b>2</b>Bir arkadaşın için endişeleniyorsan</a><a href="#ruh-3"><b>3</b>Bu senin suçun değil</a><a href="#ruh-4"><b>4</b>Üzüntü ile depresyon arasındaki fark</a><a href="#ruh-yaygin"><b>5</b>En sık görülen ruhsal sorunlar ve belirtileri</a><a href="#ruh-etiket"><b>6</b>Tanı bir etiket ya da moda değil</a><a href="#ruh-damga"><b>7</b>Ruhsal sorunu olanları dışlama</a><a href="#ruh-sevgili"><b>8</b>Sevgilin ya da yakın arkadaşın ruhsal bir sorun yaşıyorsa</a><a href="#ruh-panik"><b>9</b>Panik atak geçiriyorsan</a><a href="#ruh-sinav"><b>10</b>Sınav kaygısı</a><a href="#ruh-yalnizlik"><b>11</b>Yalnız hissediyorsan</a><a href="#ruh-yeme"><b>12</b>Yemekle ve bedeninle kavgalıysan</a><a href="#ruh-yas"><b>13</b>Birini kaybettiysen</a><a href="#ruh-14"><b>14</b>Psikolog mu, psikiyatrist mi?</a><a href="#ruh-15"><b>15</b>İlk randevuda ne olur?</a></nav>
     </div>
 
     <div class="blocks">
@@ -1169,7 +1169,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="iliski" class="chapter grid" data-c="iliski" aria-labelledby="iliski-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg><span class="chapter__num">03</span><span class="chapter__name">İlişkiler</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg><span class="chapter__num">3</span><span class="chapter__name">İlişkiler</span></p>
         <h2 id="iliski-baslik">Sevgi seni küçültmez. Küçültüyorsa, bu sevgi değil.</h2>
         <p class="chapter__lead">Sevgisiz ya da sert bir evde büyüyen biri, kontrol edilmeyi "önemsenmek", kıskançlığı "sevgi" sanabilir. Yaşadığın şeyin bir adı olduğunu bilmek, onu fark etmenin ilk adımıdır.</p>
       </header>
@@ -1178,7 +1178,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">Tekrar</span><span class="glance__txt">asıl işaret bu: bir kez değil, tekrar eden davranış</span></li>
         <li><span class="glance__big">ALO 183</span><span class="glance__txt">psikolojik şiddet için de 7/24 arayabilirsin</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="İlişkiler: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#iliski-1"><b>01</b>Kavramlar sözlüğü</a><a href="#iliski-2"><b>02</b>Bunlardan nasıl kurtulur, nasıl aşarsın?</a></nav>
+      <nav class="jump fade-up" aria-label="İlişkiler: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#iliski-1"><b>1</b>Kavramlar sözlüğü</a><a href="#iliski-2"><b>2</b>Bunlardan nasıl kurtulur, nasıl aşarsın?</a></nav>
     </div>
 
     <div class="blocks">
@@ -1404,7 +1404,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="siddet" class="chapter grid" data-c="siddet" aria-labelledby="siddet-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="m5.7 5.7 3.8 3.8M14.5 14.5l3.8 3.8M18.3 5.7l-3.8 3.8M9.5 14.5l-3.8 3.8"/></svg><span class="chapter__num">04</span><span class="chapter__name">Taciz ve şiddet</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="m5.7 5.7 3.8 3.8M14.5 14.5l3.8 3.8M18.3 5.7l-3.8 3.8M9.5 14.5l-3.8 3.8"/></svg><span class="chapter__num">4</span><span class="chapter__name">Taciz ve şiddet</span></p>
         <h2 id="siddet-baslik">Sana yapılan senin suçun değil.</h2>
         <p class="chapter__lead">Taciz, saldırı, zorbalık, takip ya da zorla evlendirme. Yapan kim olursa olsun ve ne zaman olmuş olursa olsun yardım isteyebilirsin. Burada ilk ne yapacağın, hakların ve seni dinleyecek yerler var.</p>
       </header>
@@ -1413,7 +1413,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">6284</span><span class="glance__txt">sayılı Kanun psikolojik şiddeti de kapsar; kadınları, çocukları ve aile bireylerini korur</span></li>
         <li><span class="glance__big">WhatsApp</span><span class="glance__txt">sesli konuşamıyorsan ALO 183'e yazabilirsin: 0501 183 0 183</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Taciz ve şiddet: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#iliski-taciz"><b>01</b>Taciz ya da cinsel saldırıya uğradıysan</a><a href="#iliski-taciz-yasa"><b>02</b>Taciz ve cinsel saldırıda hakların</a><a href="#iliski-taciz-arkadas"><b>03</b>Biri sana taciz ya da saldırıyı anlattıysa</a><a href="#siddet-evlilik"><b>04</b>Zorla ya da erken yaşta evlendirilmek istiyorlarsa</a><a href="#iliski-zorbalik"><b>05</b>Okulda ve internette zorbalık</a><a href="#iliski-hukuk"><b>06</b>Hukuki haklarını bil</a></nav>
+      <nav class="jump fade-up" aria-label="Taciz ve şiddet: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#iliski-taciz"><b>1</b>Taciz ya da cinsel saldırıya uğradıysan</a><a href="#iliski-taciz-yasa"><b>2</b>Taciz ve cinsel saldırıda hakların</a><a href="#iliski-taciz-arkadas"><b>3</b>Biri sana taciz ya da saldırıyı anlattıysa</a><a href="#siddet-evlilik"><b>4</b>Zorla ya da erken yaşta evlendirilmek istiyorlarsa</a><a href="#iliski-zorbalik"><b>5</b>Okulda ve internette zorbalık</a><a href="#iliski-hukuk"><b>6</b>Hukuki haklarını bil</a></nav>
     </div>
 
     <div class="blocks">
@@ -1544,7 +1544,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="cinsel" class="chapter grid" data-c="cinsel" aria-labelledby="cinsel-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 19 6v5c0 4.6-3 8.3-7 10-4-1.7-7-5.4-7-10V6z"/><path d="M12 9v6M9 12h6"/></svg><span class="chapter__num">05</span><span class="chapter__name">Cinsel sağlık</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 19 6v5c0 4.6-3 8.3-7 10-4-1.7-7-5.4-7-10V6z"/><path d="M12 9v6M9 12h6"/></svg><span class="chapter__num">5</span><span class="chapter__name">Cinsel sağlık</span></p>
         <h2 id="cinsel-baslik">Cinsel sağlık da sağlıktır. Sormak ayıp değil.</h2>
         <p class="chapter__lead">Bazı enfeksiyonlar sadece ilişkiyle değil, ten tene temasla, ortak kullanılan jilet ve havluyla ya da kan yoluyla da bulaşır. Çoğu ilaçla tamamen iyileşir, iyileşmeyenler de kontrol altına alınabilir. Asıl tehlike utanıp doktora gitmemektir.</p>
       </header>
@@ -1553,7 +1553,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">4 / 8</span><span class="glance__txt">en sık görülen sekiz enfeksiyondan dördü ilaçla tamamen iyileşir</span></li>
         <li><span class="glance__big">Anonim</span><span class="glance__txt">GDTM'lerde kimlik vermeden, ücretsiz HIV testi</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Cinsel sağlık: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#beden-ergenlik"><b>01</b>Bedenin değişiyor: bu normal mi?</a><a href="#beden-adet"><b>02</b>İlk adet ve sonrası</a><a href="#cinsel-riza"><b>03</b>Rıza nedir?</a><a href="#cinsel-1"><b>04</b>Önce şunu bil</a><a href="#cinsel-5"><b>05</b>Hepsi bir arada: enfeksiyonlar</a><a href="#cinsel-6"><b>06</b>Neyle bulaşmaz?</a><a href="#cinsel-7"><b>07</b>Korunma: her biri ne işe yarar?</a><a href="#cinsel-gebelik"><b>08</b>Gebelikten korunma ve ertesi gün hapı</a><a href="#cinsel-18"><b>09</b>18 yaşından küçüksen</a><a href="#cinsel-10"><b>10</b>Ücretsiz ya da düşük maliyetli yollar</a></nav>
+      <nav class="jump fade-up" aria-label="Cinsel sağlık: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#beden-ergenlik"><b>1</b>Bedenin değişiyor: bu normal mi?</a><a href="#beden-adet"><b>2</b>İlk adet ve sonrası</a><a href="#cinsel-riza"><b>3</b>Rıza nedir?</a><a href="#cinsel-1"><b>4</b>Önce şunu bil</a><a href="#cinsel-5"><b>5</b>Hepsi bir arada: enfeksiyonlar</a><a href="#cinsel-6"><b>6</b>Neyle bulaşmaz?</a><a href="#cinsel-7"><b>7</b>Korunma: her biri ne işe yarar?</a><a href="#cinsel-gebelik"><b>8</b>Gebelikten korunma ve ertesi gün hapı</a><a href="#cinsel-18"><b>9</b>18 yaşından küçüksen</a><a href="#cinsel-10"><b>10</b>Ücretsiz ya da düşük maliyetli yollar</a></nav>
     </div>
 
     <div class="blocks">
@@ -1884,7 +1884,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="madde" class="chapter grid" data-c="madde" aria-labelledby="madde-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z"/><path d="m8.5 8.5 7 7"/></svg><span class="chapter__num">06</span><span class="chapter__name">Bağımlılık</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z"/><path d="m8.5 8.5 7 7"/></svg><span class="chapter__num">6</span><span class="chapter__name">Bağımlılık</span></p>
         <h2 id="madde-baslik">"Bundan bir şey olmaz" diye bir madde yok.</h2>
         <p class="chapter__lead">Uyuşturucuyla ilgili en tehlikeli cümleler "bir kereden bir şey olmaz", "bu doğal, zararsız" ve "ben kontrol ederim". Bu bölüm o cümlelerin neden yanlış olduğunu resmi kaynaklarla anlatıyor. Başladıysan da yol bitmedi: ücretsiz tedavi var ve hakkında soruşturma başlamadan önce kendin başvurursan kullanmaktan ceza verilmiyor. Kumar, oyun ve ekran bağımlılığı da bu bölümün sonunda.</p>
       </header>
@@ -1893,7 +1893,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">%8,1</span><span class="glance__txt">dünyada madde kullanım bozukluğu olanların yalnızca bu kadarı tedaviye ulaşabiliyor</span></li>
         <li><span class="glance__big">ALO 191</span><span class="glance__txt">Sağlık Bakanlığı uyuşturucu danışma hattı: 7 gün 24 saat, sabit hatlardan ücretsiz</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Bağımlılık: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#madde-1"><b>01</b>Bağımlılık nasıl başlar?</a><a href="#madde-2"><b>02</b>Duyduğun yalanlar ve gerçekleri</a><a href="#madde-3"><b>03</b>"En hafif" sanılandan en ağırına</a><a href="#madde-4"><b>04</b>Bir arkadaşın kötüleşirse: aşırı doz</a><a href="#madde-birak"><b>05</b>Bırakmak istiyorsan: adım adım</a><a href="#madde-6"><b>06</b>Tedavi istemek seni suçlu yapmaz</a><a href="#madde-7"><b>07</b>Sana teklif edilirse ne dersin?</a><a href="#bagimlilik-kumar"><b>08</b>Kumar ve sanal bahis</a><a href="#bagimlilik-ekran"><b>09</b>Oyun, telefon ve sosyal medya</a></nav>
+      <nav class="jump fade-up" aria-label="Bağımlılık: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#madde-1"><b>1</b>Bağımlılık nasıl başlar?</a><a href="#madde-2"><b>2</b>Duyduğun yalanlar ve gerçekleri</a><a href="#madde-3"><b>3</b>"En hafif" sanılandan en ağırına</a><a href="#madde-4"><b>4</b>Bir arkadaşın kötüleşirse: aşırı doz</a><a href="#madde-birak"><b>5</b>Bırakmak istiyorsan: adım adım</a><a href="#madde-6"><b>6</b>Tedavi istemek seni suçlu yapmaz</a><a href="#madde-7"><b>7</b>Sana teklif edilirse ne dersin?</a><a href="#bagimlilik-kumar"><b>8</b>Kumar ve sanal bahis</a><a href="#bagimlilik-ekran"><b>9</b>Oyun, telefon ve sosyal medya</a></nav>
     </div>
 
     <div class="blocks">
@@ -2116,7 +2116,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="ifade" class="chapter grid" data-c="ifade" aria-labelledby="ifade-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" stroke-width="2.4"/></svg><span class="chapter__num">07</span><span class="chapter__name">Kendini ifade etmek</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" stroke-width="2.4"/></svg><span class="chapter__num">7</span><span class="chapter__name">Kendini ifade etmek</span></p>
         <h2 id="ifade-baslik">Konuşmak sana zor geliyorsa, bunun bir mekanizması var.</h2>
         <p class="chapter__lead">"Biraz cesaretlen" ya da "git birine selam ver" demek kolay. Ama sosyal kaygı yaşayan biri için bu adımlar dağ gibi gelebilir. Önce neden böyle hissettiğini anlamak işe yarar.</p>
       </header>
@@ -2125,7 +2125,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">4 + 6 sn</span><span class="glance__txt">burnundan 4 saniye nefes al, ağzından 6 saniyede ver</span></li>
         <li><span class="glance__big">3</span><span class="glance__txt">zor anlarda hazır kullanabileceğin cümle</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Kendini ifade etmek: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#ifade-1"><b>01</b>Kaçınma kaygıyı neden büyütür?</a><a href="#ifade-2"><b>02</b>Kendi merdivenini sen kurarsın</a><a href="#ifade-3"><b>03</b>Kaygı anında bedeninde ne olur?</a><a href="#ifade-4"><b>04</b>Zor anlar için hazır cümleler</a></nav>
+      <nav class="jump fade-up" aria-label="Kendini ifade etmek: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#ifade-1"><b>1</b>Kaçınma kaygıyı neden büyütür?</a><a href="#ifade-2"><b>2</b>Kendi merdivenini sen kurarsın</a><a href="#ifade-3"><b>3</b>Kaygı anında bedeninde ne olur?</a><a href="#ifade-4"><b>4</b>Zor anlar için hazır cümleler</a></nav>
     </div>
 
     <div class="blocks">
@@ -2196,7 +2196,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="hayat" class="chapter grid" data-c="hayat" aria-labelledby="hayat-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7 2.5 13a2.5 2.5 0 0 0 5 0z"/><path d="M19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/></svg><span class="chapter__num">08</span><span class="chapter__name">Hak arama</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7 2.5 13a2.5 2.5 0 0 0 5 0z"/><path d="M19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/></svg><span class="chapter__num">8</span><span class="chapter__name">Hak arama</span></p>
         <h2 id="hayat-baslik">Hakkını aramak için zengin olmana gerek yok.</h2>
         <p class="chapter__lead">Bunları evde kimse öğretmediyse sorun değil. Bilmemek ayıp değil, herkes bir yerden öğrenir.</p>
       </header>
@@ -2205,7 +2205,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
         <li><span class="glance__big">10 gün</span><span class="glance__txt">başvurun reddedilirse baro başkanına itiraz süresi</span></li>
         <li><span class="glance__big">ALO 144</span><span class="glance__txt">hangi sosyal yardımlardan yararlanabileceğini sor</span></li>
       </ul>
-      <nav class="jump fade-up" aria-label="Hak arama: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#hayat-avukat"><b>01</b>Ücretsiz avukat: adli yardım</a><a href="#hayat-para"><b>02</b>Maddi olarak çok zordaysan</a><a href="#hayat-okul"><b>03</b>Okulla ilgili sorunların</a><a href="#hayat-is"><b>04</b>İşe başlarken: sigorta ve şikâyet</a><a href="#hayat-cocuk-isci"><b>05</b>18 yaşından küçük çalışıyorsan</a><a href="#hayat-dolandiricilik"><b>06</b>İnternette dolandırıldıysan</a><a href="#hayat-burs"><b>07</b>Üniversite için burs ve kredi</a><a href="#hayat-8"><b>08</b>Resmi bir işte ne yapacağını bilmiyorsan</a></nav>
+      <nav class="jump fade-up" aria-label="Hak arama: bu bölümde"><span class="jump__t">Bu bölümde</span><a href="#hayat-avukat"><b>1</b>Ücretsiz avukat: adli yardım</a><a href="#hayat-para"><b>2</b>Maddi olarak çok zordaysan</a><a href="#hayat-okul"><b>3</b>Okulla ilgili sorunların</a><a href="#hayat-is"><b>4</b>İşe başlarken: sigorta ve şikâyet</a><a href="#hayat-cocuk-isci"><b>5</b>18 yaşından küçük çalışıyorsan</a><a href="#hayat-dolandiricilik"><b>6</b>İnternette dolandırıldıysan</a><a href="#hayat-burs"><b>7</b>Üniversite için burs ve kredi</a><a href="#hayat-8"><b>8</b>Resmi bir işte ne yapacağını bilmiyorsan</a></nav>
     </div>
 
     <div class="blocks">
@@ -2325,7 +2325,7 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <section id="rehber" class="chapter grid" data-c="rehber" aria-labelledby="rehber-baslik">
     <div class="band">
       <header class="chapter__head fade-up">
-        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9 10.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg><span class="chapter__num">09</span><span class="chapter__name">Rehber</span></p>
+        <p class="chapter__mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9 10.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg><span class="chapter__num">9</span><span class="chapter__name">Rehber</span></p>
         <h2 id="rehber-baslik">Nereye başvurulur? Hepsi bir arada.</h2>
         
       </header>

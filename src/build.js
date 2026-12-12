@@ -130,7 +130,7 @@ function chapters(src) {
       return `${pre}<h3 id="${hid}"${acik || ""}${k ? ` data-k="${k}"` : ""}>${t}</h3>`;
     });
     const jump = subs.length
-      ? `<nav class="jump fade-up" aria-label="${(sec.match(/class="chapter__name">([^<]+)</) || [, ""])[1]}: ${t_("bu bölümde")}"><span class="jump__t">${t_("Bu bölümde")}</span>${subs.map(([id, t], i) => `<a href="#${id}"><b>${String(i + 1).padStart(2, "0")}</b>${t}</a>`).join("")}</nav>`
+      ? `<nav class="jump fade-up" aria-label="${(sec.match(/class="chapter__name">([^<]+)</) || [, ""])[1]}: ${t_("bu bölümde")}"><span class="jump__t">${t_("Bu bölümde")}</span>${subs.map(([id, t], i) => `<a href="#${id}"><b>${i + 1}</b>${t}</a>`).join("")}</nav>`
       : "";
     return sec.replace("{{JUMP}}", jump);
   });
