@@ -90,10 +90,10 @@ const R = [
  {
   "tr": "Depresyon",
   "en": "Depression",
-  "d": "Sıradan bir üzüntü değildir. En az iki haftadır, neredeyse her gün ve günün çoğunda süren çökkünlük, boşluk ya da sinirlilik ya da hiçbir şeyden keyif alamamaktır.",
+  "d": "Sıradan bir üzüntü değildir. En az iki haftadır, neredeyse her gün ve günün çoğunda süren çöküntü, boşluk ya da sinirlilik ya da hiçbir şeyden keyif alamamaktır.",
   "s": "Dikkat dağınıklığı, aşırı suçluluk ve değersizlik, gelecekten umutsuzluk, ölüm ya da hayatına son verme düşünceleri, uyku ve iştah değişiklikleri, sürekli yorgunluk.",
   "q": "“Yataktan kalkmak bile dağa tırmanmak gibi. Aslında üzgün de değilim; hiçbir şey hissetmiyorum.”",
-  "t": "Psikolojik tedavi etkilidir; yaşa ve şiddete göre ilaç da düşünülebilir. Hayatına son vermeyi düşünüyorsan bu bölümün ilk başlığına bak.",
+  "t": "Psikolojik tedavi etkilidir; yaşa ve şiddete göre ilaç da düşünülebilir. Hayatına son vermeyi düşünüyorsan {ruh-kriz|kendine zarar verme başlığına} bak.",
   "src": [
    [
     "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
@@ -118,7 +118,7 @@ const R = [
     "DSÖ, Ruhsal bozukluklar"
    ],
    [
-    "https://www.nhs.uk/mental-health/conditions/bipolar-disorder/overview/",
+    "https://www.nhs.uk/mental-health/conditions/bipolar-disorder/",
     "NHS, Bipolar bozukluk"
    ]
   ]
@@ -146,7 +146,7 @@ const R = [
   "t": "Tanı için uzman değerlendirmesi gerekir. Destek ve davranışsal yöntemler, bazı durumlarda ilaç kullanılır.",
   "src": [
    [
-    "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/symptoms/",
+    "https://www.nhs.uk/conditions/adhd-children-teenagers/",
     "NHS, DEHB"
    ],
    [
@@ -168,7 +168,7 @@ const R = [
     "DSÖ, Ruhsal bozukluklar"
    ],
    [
-    "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/overview/",
+    "https://www.nhs.uk/mental-health/conditions/ptsd-post-traumatic-stress-disorder/",
     "NHS, TSSB"
    ]
   ]

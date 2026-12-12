@@ -79,8 +79,8 @@ ${pad}  <summary><span>${names(r)}</span></summary>
 ${pad}  <div class="acc__body">
 ${pad}    <p><span class="k">${t_("Nedir?")}</span>${esc(t_(r.d))}</p>
 ${pad}    <p><span class="k">${t_("Belirtiler")}</span>${esc(t_(r.s))}</p>
-${pad}    <p class="q"><span class="k">${t_("Yaşayan biri anlatıyor")}</span>${esc(t_(r.q))}</p>
-${pad}    <p><span class="k">${t_("Tedavi")}</span>${esc(t_(r.t))}</p>
+${pad}    <p class="q"><span class="k">${t_("Nasıl hissettiriyor?")}</span>${esc(t_(r.q))}</p>
+${pad}    <p><span class="k">${t_("Tedavi")}</span>${esc(t_(r.t)).replace(/\{([\w-]+)\|([^}]+)\}/g, '<a href="#$1">$2</a>')}</p>
 ${pad}    <p class="src">${t_("Kaynak:")} ${r.src.map(([h, x]) => `<a href="${h}">${t_(x)}</a>`).join(" · ")}</p>
 ${pad}  </div>
 ${pad}</details></li>`).join("\n");
