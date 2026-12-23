@@ -419,6 +419,10 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
 .checked { margin-top: 14px; font-size: 0.8125rem; color: var(--muted); }
 .footer { padding-block: 96px 48px; row-gap: 12px; font-size: 0.875rem; color: var(--muted); }
 .footer p { grid-column: span 3; max-width: 38em; }
+.closing { grid-column: 1 / -1; margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--rule); text-align: center; font-size: 1.0625rem; line-height: 1.7; color: var(--text-2); }
+.footer .closing p { max-width: none; }
+.footer .closing__last { margin-top: 20px; font-size: clamp(1.625rem, 1.2rem + 2vw, 2.5rem); line-height: 1.2; text-wrap: balance; color: var(--accent); }
+.closing__last strong { font-weight: 700; color: inherit; }
 
 /* ---------- paneller (konular, arama, acil) ---------- */
 .sheet {
@@ -2376,6 +2380,12 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
 <footer class="footer grid">
   <p><strong>Yalnız Değilsin</strong> bilgilendirme amaçlıdır; tıbbi, psikolojik ya da hukuki tavsiyenin yerini tutmaz. Kendi durumun için mutlaka bir uzmana başvur.</p>
   <p>Bilgiler Kasım 2026'da resmi ve akademik kaynaklardan derlendi. Sayfa henüz bir sağlık uzmanı ve bir hukukçu tarafından kontrol edilmedi.</p>
+  <div class="closing">
+    <p>Bu site ücretsizdir ve hep öyle kalacaktır.</p>
+    <p>Satılık değildir. Reklam almaz. Hiçbir görüşün sözcüsü değildir.</p>
+    <p>Katkı veren olur, yöneten olmaz.</p>
+    <p class="closing__last"><strong>Kim olursan ol, burası senin.</strong></p>
+  </div>
 </footer>
 
 <!-- mobil alt gezinme çubuğu -->

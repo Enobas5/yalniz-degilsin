@@ -419,6 +419,10 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
 .checked { margin-top: 14px; font-size: 0.8125rem; color: var(--muted); }
 .footer { padding-block: 96px 48px; row-gap: 12px; font-size: 0.875rem; color: var(--muted); }
 .footer p { grid-column: span 3; max-width: 38em; }
+.closing { grid-column: 1 / -1; margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--rule); text-align: center; font-size: 1.0625rem; line-height: 1.7; color: var(--text-2); }
+.footer .closing p { max-width: none; }
+.footer .closing__last { margin-top: 20px; font-size: clamp(1.625rem, 1.2rem + 2vw, 2.5rem); line-height: 1.2; text-wrap: balance; color: var(--accent); }
+.closing__last strong { font-weight: 700; color: inherit; }
 
 /* ---------- paneller (konular, arama, acil) ---------- */
 .sheet {
@@ -2376,6 +2380,12 @@ html:not(.js) .menu ul { flex-wrap: wrap; gap: 0 18px; }
   <p><strong>You Are Not Alone</strong> is for information only; it doesn't replace medical, psychological or legal advice. For your own situation, always consult a professional.</p>
   <p>The information was compiled from official and academic sources in November 2026. The page has not yet been checked by a health professional or a lawyer.</p>
   <p>This is a translation; the Turkish page is the original. The laws, services and phone numbers are those of Türkiye. Some helplines may answer only in Turkish, so ask whether someone speaks your language.</p>
+  <div class="closing">
+    <p>This site is free and always will be.</p>
+    <p>It is not for sale. It carries no ads. It speaks for no ideology.</p>
+    <p>Anyone may contribute; no one may control it.</p>
+    <p class="closing__last"><strong>Whoever you are, this place is yours.</strong></p>
+  </div>
 </footer>
 
 <!-- mobil alt gezinme çubuğu -->
